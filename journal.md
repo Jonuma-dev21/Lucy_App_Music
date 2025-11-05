@@ -12,3 +12,16 @@ Il manque encore un peu de refactoring dans cette partie pour améliorer la lisi
 Aujourd’hui, j’ai commencé à mieux structurer les fichiers du projet en séparant les éléments exécutables des documents de présentation et de documentation. J'ai mis les  éléments exécutables dans le fichier **bin**.
 J’ai également ajouté un nouvel élément graphique : **la barre de recherche**.
 
+### Mercredi 5 Novembre (03:50)
+
+Ce matin, avant la séance, j’ai travaillé sur la **documentation du projet Lucy** afin de mieux visualiser le contexte et les limites du projet.  
+J’ai commencé par identifier **quatre types d’acteurs principaux** dans l’application :
+
+- **Internaute** : utilisateur non connecté, qui ne laisse aucune trace.  
+- **Utilisateur** : membre standard, disposant d’un compte personnel.  
+- **Créateur** : artiste ou musicien pouvant ajouter des contenus multimédias (musiques, albums, etc.).  
+- **Administrateur** : gestionnaire de la plateforme, disposant de tous les droits sur les comptes et le contenu.
+
+Pour le moment, seuls les deux premiers acteurs (**Internaute** et **Utilisateur**) seront pris en compte, compte tenu du temps disponible.
+
+J’ai également commencé à rédiger et superviser plusieurs **scénarios de cas d’utilisation**, proposés en partie avec l’aide de *ChatGPT*, afin de mieux comprendre la structure générale et les interactions fréquentes de l’application.
