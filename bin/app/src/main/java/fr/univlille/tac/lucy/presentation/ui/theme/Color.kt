@@ -1,4 +1,4 @@
-package fr.univlille.tac.lucy.ui.theme
+package fr.univlille.tac.lucy.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -1,4 +1,4 @@
-package fr.univlille.tac.lucy.data
+package fr.univlille.tac.lucy.domain.model
 
 data class Track(
     val id: String,

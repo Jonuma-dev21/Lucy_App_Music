@@ -25,3 +25,6 @@ J’ai commencé par identifier **quatre types d’acteurs principaux** dans l�
 Pour le moment, seuls les deux premiers acteurs (**Internaute** et **Utilisateur**) seront pris en compte, compte tenu du temps disponible.
 
 J’ai également commencé à rédiger et superviser plusieurs **scénarios de cas d’utilisation**, proposés en partie avec l’aide de *ChatGPT*, afin de mieux comprendre la structure générale et les interactions fréquentes de l’application.
+
+### Mercreid 19 Novembre
+Aujourd’hui, j’ai restructuré le projet en mettant en place une architecture basée sur la Clean Architecture ainsi que le modèle MVVM, qui s’intègre très bien avec Jetpack Compose pour les projets Kotlin.
