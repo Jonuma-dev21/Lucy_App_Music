@@ -30,7 +30,7 @@
         android:testOnly="true"
         android:theme="@style/Theme.Lucy" >
         <activity
-            android:name="fr.univlille.tac.lucy.MainActivity"
+            android:name="fr.univlille.tac.lucy.presentation.activity.MusicAppActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.Lucy" >

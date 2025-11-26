@@ -28,3 +28,20 @@ J’ai également commencé à rédiger et superviser plusieurs **scénarios de 
 
 ### Mercreid 19 Novembre
 Aujourd’hui, j’ai restructuré le projet en mettant en place une architecture basée sur la Clean Architecture ainsi que le modèle MVVM, qui s’intègre très bien avec Jetpack Compose pour les projets Kotlin.
+ 
+### Mercredi 26 Novembre
+
+Aujourd’hui, j’ai reussi à me connecter à l’API iTunes grâce à Retrofit afin de récupérer des données en fonction du nom d’un artiste.  
+L’API renvoie un JSON et j’ai utilisé **Moshi** pour le parser et transformer la réponse en objets Kotlin.
+
+J’ai du respecter  l'architecture **Clean Architecture + MVVM**, en mettant en place :
+- un **Repository** pour gérer les appels réseau ,
+- un **ViewModel** pour exécuter la requête et exposer les données à l’UI,
+- une **MusicListScreen** qui observe les données via un `StateFlow`.
+
+Pour tester, j’ai commencé par afficher uniquement les URLs des images dans le **Logcat**.  
+Ensuite, j’ai affiché les donnees dans une **LazyColumn** en ajoutant mes *TrackItems*, puis j'ai utilisé **Coil** pour charger les images depuis leurs URLs.
+
+On voir tout ça dans Ces étapes :
+
+ Appel API → Parsing JSON → Mapping → ViewModel → UI

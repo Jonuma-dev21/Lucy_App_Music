@@ -1,5 +1,6 @@
 package fr.univlille.tac.lucy.presentation.activity
 
+import android.annotation.SuppressLint
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -10,14 +11,23 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import fr.univlille.tac.lucy.presentation.ui.screen.MusicListScreen
 import fr.univlille.tac.lucy.presentation.ui.theme.LucyTheme
 
 class MusicAppActivity : ComponentActivity() {
+    @SuppressLint("CoroutineCreationDuringComposition")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
+            MusicListScreen()
+        }
+    }
+}
+
+@Composable
+fun MusicApp() {
+
             LucyTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Text(
@@ -27,6 +37,6 @@ class MusicAppActivity : ComponentActivity() {
                 }
             }
         }
-    }
-}
+
+
 

@@ -25,6 +25,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
+import fr.univlille.tac.lucy.data.model.MusicTrack
 import fr.univlille.tac.lucy.domain.model.Track
 import fr.univlille.tac.lucy.presentation.ui.theme.PurpleGrey40
 
@@ -32,9 +33,9 @@ import fr.univlille.tac.lucy.presentation.ui.theme.PurpleGrey40
 //@Preview
 @Composable
 fun TrackItem(
-    track: Track,
-    onPlayClick: (Track) -> Unit,
-    onFavoriteClick: (Track) -> Unit
+    track: MusicTrack,
+    onPlayClick: (MusicTrack) -> Unit,
+    onFavoriteClick: (MusicTrack) -> Unit
 )
 {
     Row( modifier = Modifier
@@ -96,7 +97,7 @@ fun TrackItem(
 }
 
 
-val track = Track(
+val track = MusicTrack(
     id = "1",
     title = "Shape of You Shape of eeedyyyyyyyyyydd  ",
     artist = "Ed Sheeran",
