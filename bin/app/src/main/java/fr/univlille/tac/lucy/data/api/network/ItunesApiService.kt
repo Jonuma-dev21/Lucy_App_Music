@@ -1,6 +1,6 @@
 package fr.univlille.tac.lucy.data.network
 
-import fr.univlille.tac.lucy.data.model.ITunesResponse
+import fr.univlille.tac.lucy.data.api.model.ITunesResponse
 import retrofit2.http.GET
 import retrofit2.http.Query
 
