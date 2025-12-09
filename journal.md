@@ -45,3 +45,15 @@ Ensuite, j’ai affiché les donnees dans une **LazyColumn** en ajoutant mes *Tr
 On voir tout ça dans Ces étapes :
 
  Appel API → Parsing JSON → Mapping → ViewModel → UI
+
+
+### Mercredi 03 Novembre
+
+Aujourd’hui, mon objectif était de connecter mon repository à la base de données `LucyDatabase` ainsi qu’à l’API iTunes, afin que le repository récupère d’abord les données en local et, si elles ne sont pas trouvées, les cherche ensuite sur la base locale ou via l’API.
+
+Pour gérer les musiques favorites, j’ai créé une table `Favorite`. Ce choix est motivé par le volume de données utilisé : il est plus judicieux d’avoir une base dédiée aux favoris.
+
+Pour respecter la clean architecture, j’ai subdivisé le package `data` en deux sous-packages : `api` et `db`.  
+Dans `db`, je gère pour le moment les accès aux deux tables : `TrackEntity` et `FavoriteTrackEntity`.
+
+Mon objectif avant la prochaine séance est d’avoir l’ensemble correctement connecté, et d’ajouter la table `Artiste`, ainsi que potentiellement la table `Albums`.

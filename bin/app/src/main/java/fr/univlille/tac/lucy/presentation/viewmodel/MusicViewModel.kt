@@ -1,6 +1,6 @@
 package fr.univlille.tac.lucy.presentation.viewmodel
 
-import fr.univlille.tac.lucy.data.model.MusicTrack
+import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.repository.MusicRepository
 import android.util.Log
 import androidx.lifecycle.ViewModel

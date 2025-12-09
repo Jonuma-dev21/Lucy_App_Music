@@ -25,8 +25,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
-import fr.univlille.tac.lucy.data.model.MusicTrack
-import fr.univlille.tac.lucy.domain.model.Track
+import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.presentation.ui.theme.PurpleGrey40
 
 

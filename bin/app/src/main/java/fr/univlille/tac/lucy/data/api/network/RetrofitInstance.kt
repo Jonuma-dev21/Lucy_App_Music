@@ -1,4 +1,4 @@
-package fr.univlille.tac.lucy.data.network
+package fr.univlille.tac.lucy.data.api.network
 
 
 import com.squareup.moshi.Moshi
@@ -19,4 +19,6 @@ object RetrofitInstance {
             .build()
             .create(ITunesApiService::class.java)
     }
+
+
 }

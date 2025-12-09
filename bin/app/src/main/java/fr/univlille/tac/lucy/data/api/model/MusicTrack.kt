@@ -1,4 +1,4 @@
-package fr.univlille.tac.lucy.data.model
+package fr.univlille.tac.lucy.data.api.model
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
