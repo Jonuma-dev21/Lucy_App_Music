@@ -4,8 +4,8 @@ plugins {
     alias(libs.plugins.kotlin.android) apply false
     alias(libs.plugins.compose.compiler) apply false
         // KSP pour Room
-    id("com.google.devtools.ksp") version "1.9.0-1.0.12" apply false
+    id("com.google.devtools.ksp") version "2.0.21-1.0.26" apply false
         // Room Gradle Plugin (facultatif, Room 2.6+)
-   id("androidx.room") version "2.6.1" apply false
+  // id("androidx.room") version "2.6.1" apply false
 
 }

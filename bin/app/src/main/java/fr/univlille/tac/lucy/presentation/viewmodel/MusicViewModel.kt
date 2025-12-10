@@ -10,30 +10,32 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 
 class MusicViewModel(
-    private val repository: MusicRepository = MusicRepository()
+    private val repository: MusicRepository
 ) : ViewModel() {
 
-    private val _tracks = MutableStateFlow<List<MusicTrack>>(emptyList())
-    val tracks: StateFlow<List<MusicTrack>> = _tracks
+
+    private val _topTracks = MutableStateFlow<List<MusicTrack>>(emptyList())
+    val topTracks: StateFlow<List<MusicTrack>> = _topTracks
 
     init {
-        fetchTracks("sia")
+        loadTop100()
     }
 
-    private fun fetchTracks(term: String) {
+    /**
+     * Charge le top 100 si la base est vide, sinon renvoie le contenu local.
+     * La liste est observée en StateFlow pour l’UI.
+     */
+    private fun loadTop100() {
         viewModelScope.launch {
             try {
-                val result = repository.getTracks(term)
-                _tracks.value = result
+                val result = repository.getOrRefreshTop100()
+                _topTracks.value = result
 
-
-                result.forEach { track ->
-                    Log.d("API_TEST", "Artwork URL: ${track.imageUrl}")
-                }
-
+                Log.d("VM", "Top100 chargé (${result.size}) musiques")
             } catch (e: Exception) {
-                Log.e("API_TEST", "Erreur API iTunes", e)
+                Log.e("VM", "Erreur chargement Top100", e)
             }
         }
     }
+
 }

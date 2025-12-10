@@ -112,4 +112,3 @@ val track = MusicTrack(
 fun TrackItemPreview() {
     TrackItem(track = track, onPlayClick = {}, onFavoriteClick = {})
 }
-

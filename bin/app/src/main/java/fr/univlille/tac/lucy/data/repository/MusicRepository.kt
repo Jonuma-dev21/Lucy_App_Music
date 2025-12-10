@@ -15,6 +15,8 @@ class MusicRepository (private val dao: TrackDao) {
        return response.results.map { it }
     }
 
+
+
    suspend fun getTrack(term: String): MusicTrack {
 
         val local = dao.getTrackByName(term)
@@ -30,10 +32,28 @@ class MusicRepository (private val dao: TrackDao) {
 
         dao.insert(remote.toEntity())
 
+      return remote
+    }
 
-      //return remote.toDomain()
-       return MusicTrack(
-       )
+    suspend fun getOrRefreshTop100(): List<MusicTrack> {
+
+
+        val count = dao.countTracks()
+
+        if (count == 0) {
+
+            val response = RetrofitInstance.api.searchTracks("top")
+
+            val tracks = response.results
+                .take(100)
+
+            dao.clearAll()
+            dao.insertAll(tracks.map { it.toEntity() })
+
+            return tracks.map { it }
+        }
+
+        return dao.getAllTracks().map { it.toDomain() }
     }
 
 }

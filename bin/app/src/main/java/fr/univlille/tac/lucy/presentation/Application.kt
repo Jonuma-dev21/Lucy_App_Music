@@ -30,31 +30,6 @@ class MyApplication : Application() {
     override fun onCreate() {
         super.onCreate()
 
-        // Utilisation d'une coroutine pour lancer le test
-        CoroutineScope(Dispatchers.IO).launch {
-            try {
-                // 1. Recherche quelques musiques d'Eminem depuis iTunes
-                val tracks = repository.getTracks("Eminem")
 
-                // 2. On les insère dans la base Room
-                tracks.forEach { track ->
-                    dao.insert(track.toEntity())
-                    Log.d("MyApp", "Inserted track: ${track.title} by ${track.artist}")
-                }
-
-                // 3. On récupère toutes les musiques depuis la base pour test
-                val allTracks = dao.getAllTracks()
-                allTracks.forEach { entity ->
-                    Log.d("MyApp", "DB Track: ${entity.title} - ${entity.artist}")
-                }
-
-                // 4. Test d'une recherche par nom
-                val searchTrack = dao.getTrackByName("Lose Yourself")
-                Log.d("MyApp", "Found track by name: ${searchTrack?.title} - ${searchTrack?.artist}")
-
-            } catch (e: Exception) {
-                Log.e("MyApp", "Error fetching tracks: ${e.message}", e)
-            }
-        }
     }
 }

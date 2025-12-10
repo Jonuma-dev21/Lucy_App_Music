@@ -15,11 +15,12 @@ import coil.compose.rememberAsyncImagePainter
 import fr.univlille.tac.lucy.presentation.ui.components.TrackItem
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 
+
 @Composable
 fun MusicListScreen(
     viewModel: MusicViewModel = viewModel()
 ) {
-    val tracks by viewModel.tracks.collectAsState()
+    val tracks by viewModel.topTracks.collectAsState()
 
     LazyColumn(
         modifier = Modifier

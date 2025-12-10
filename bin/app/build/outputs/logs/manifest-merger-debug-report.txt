@@ -1,375 +1,375 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-28:12
-INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-28:12
-INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-28:12
-INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-28:12
-MERGED from [androidx.compose.material3:material3-android:1.2.1] /local/.gradle/caches/8.13/transforms/2415cbd42e3b1fb0f1a5f7ba4fb51fb7/transformed/material3-release/AndroidManifest.xml:17:1-22:12
-MERGED from [io.coil-kt:coil-compose:2.6.0] /local/.gradle/caches/8.13/transforms/8f15aca94768a096536c4fee8da4407b/transformed/coil-compose-2.6.0/AndroidManifest.xml:2:1-7:12
-MERGED from [io.coil-kt:coil-compose-base:2.6.0] /local/.gradle/caches/8.13/transforms/af4a4c5dd7c9b081b3f56c89f49929d0/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /local/.gradle/caches/8.13/transforms/3bbae7bd6ad3c7ab7d977f61fda937be/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /local/.gradle/caches/8.13/transforms/ffd136a1fe95acf869ca5c2f951c5428/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.material:material-android:1.6.6] /local/.gradle/caches/8.13/transforms/cbcdd54f1fb27dd00e9c792461d95d88/transformed/material-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.animation:animation-core-android:1.6.6] /local/.gradle/caches/8.13/transforms/a6315073652b2243f16cc1fc2115fb2e/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.animation:animation-android:1.6.6] /local/.gradle/caches/8.13/transforms/d86c3ca14b5df3a10bd24883d68d89bf/transformed/animation-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.6] /local/.gradle/caches/8.13/transforms/fa4f170135fd9de31b6fc75f2723a202/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.foundation:foundation-android:1.6.6] /local/.gradle/caches/8.13/transforms/7cf0faa4d557e0c24eb9dd1229ae914a/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.6] /local/.gradle/caches/8.13/transforms/2b349f659ae2a2d0b58a4032810dd8f5/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-unit-android:1.6.6] /local/.gradle/caches/8.13/transforms/3a34c9da27a206ea69ddbcdebb086a16/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-geometry-android:1.6.6] /local/.gradle/caches/8.13/transforms/5daf885084112c3ab7a4f21cb90a280a/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-util-android:1.6.6] /local/.gradle/caches/8.13/transforms/2e662fd4142d3116caf033f3526a116b/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-text-android:1.6.6] /local/.gradle/caches/8.13/transforms/ff822a0974a7bcbb21a2a8f8d13be375/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.6] /local/.gradle/caches/8.13/transforms/1fbe78ebac2b5a05fc6b84ef2afd9668/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.compose.ui:ui-graphics-android:1.6.6] /local/.gradle/caches/8.13/transforms/eb5d5e40d79e0b31840b58f5fe164e95/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /local/.gradle/caches/8.13/transforms/f894e08e14f80ab607dcec4e73a61344/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /local/.gradle/caches/8.13/transforms/52e0707cbc2bfe107220cbd59c5d61b4/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.savedstate:savedstate:1.2.1] /local/.gradle/caches/8.13/transforms/2663bb601f275c384752ef4a70f76eb0/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [io.coil-kt:coil:2.6.0] /local/.gradle/caches/8.13/transforms/5cbfda88003885865d0bc69c192a425b/transformed/coil-2.6.0/AndroidManifest.xml:2:1-7:12
-MERGED from [io.coil-kt:coil-base:2.6.0] /local/.gradle/caches/8.13/transforms/aa99bb80f8488449c2859c51d41053f6/transformed/coil-base-2.6.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /local/.gradle/caches/8.13/transforms/1a1776a11925ecef9b3c7f4a18b0417f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
-MERGED from [androidx.core:core-ktx:1.12.0] /local/.gradle/caches/8.13/transforms/1fe1f4ab4d6b0daaf465f240485222b5/transformed/core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.autofill:autofill:1.0.0] /local/.gradle/caches/8.13/transforms/29370b7e3e29ddfa39b6811f439a5090/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /local/.gradle/caches/8.13/transforms/ffcdefa07e9f5af274945f072382163b/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /local/.gradle/caches/8.13/transforms/f361f407dfa5a84d39ed79f2f9fb302d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /local/.gradle/caches/8.13/transforms/432929a2c00e7c99d45a546da2d1f758/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.0] /local/.gradle/caches/8.13/transforms/06f8c951b0fa5356640c7e542408534d/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.0] /local/.gradle/caches/8.13/transforms/37b6d8e183eb38188beb7f2169e541ee/transformed/lifecycle-livedata-core-2.8.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.0] /local/.gradle/caches/8.13/transforms/e337c2b51711ec3eb4141feb923cba5b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.0] /local/.gradle/caches/8.13/transforms/fe53f01073facf4682a7b8b9b6a79116/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.0] /local/.gradle/caches/8.13/transforms/21d8a3089dc418587a78f8f9dd2ea547/transformed/lifecycle-viewmodel-savedstate-2.8.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.0] /local/.gradle/caches/8.13/transforms/e1859e82c1f25ae9f1572d1b78e199bf/transformed/lifecycle-viewmodel-ktx-2.8.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.0] /local/.gradle/caches/8.13/transforms/5ce1c2acab3130662b4b06853f649273/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
-MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /local/.gradle/caches/8.13/transforms/2a0a7152d82b507b3b718d86b73f1665/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
-MERGED from [androidx.compose.ui:ui-android:1.6.6] /local/.gradle/caches/8.13/transforms/ccd11930509b6c107485536b990b218f/transformed/ui-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /local/.gradle/caches/8.13/transforms/7e38b45702f0ee14791f8e89ee183128/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:17:1-28:12
-MERGED from [androidx.activity:activity:1.8.0] /local/.gradle/caches/8.13/transforms/f13e1727879aeec50349a513a14b4f22/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.activity:activity-ktx:1.8.0] /local/.gradle/caches/8.13/transforms/b439865c15e2ad3d60e370ef4788d6e0/transformed/activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.activity:activity-compose:1.8.0] /local/.gradle/caches/8.13/transforms/b2f6081f1803855135229880d504d836/transformed/activity-compose-1.8.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
-MERGED from [androidx.room:room-ktx:2.6.1] /local/.gradle/caches/8.13/transforms/d59e619dd4b3997f207f4b7a128a6521/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /local/.gradle/caches/8.13/transforms/dae334494f3c2bb4c552b3e84a438bb0/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.sqlite:sqlite:2.4.0] /local/.gradle/caches/8.13/transforms/720fc73373e9bf5e7fb72a59e404e062/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.6] /local/.gradle/caches/8.13/transforms/b9e767793d4b9eb9154e91309779531e/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.runtime:runtime-android:1.6.6] /local/.gradle/caches/8.13/transforms/4bd7d4aadce801b3b1d8246f1e33b143/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.annotation:annotation-experimental:1.4.0] /local/.gradle/caches/8.13/transforms/04a3c698b5b70ef8188331d809cbb88a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /local/.gradle/caches/8.13/transforms/05be3aaec44ffcab41bbb2064443fca9/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
-MERGED from [androidx.startup:startup-runtime:1.1.1] /local/.gradle/caches/8.13/transforms/58dcfe7cfe5b754db5951bbc807b581b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
-MERGED from [androidx.tracing:tracing:1.0.0] /local/.gradle/caches/8.13/transforms/bb8c66149fa80e071eb7d32567505730/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.exifinterface:exifinterface:1.3.7] /local/.gradle/caches/8.13/transforms/cbf9d2bc75bd3b314eb1aea63cd558b1/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /local/.gradle/caches/8.13/transforms/a79ef1ed9fa9caa0769410b7620132ee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
-MERGED from [androidx.interpolator:interpolator:1.0.0] /local/.gradle/caches/8.13/transforms/a87c7774a39ff032add2071ce11d6f80/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-28:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/ec9d3bda7de1b4a213c19685a46da260/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/9f8507a514ac02c615b374360f4106c1/transformed/coil-compose-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/8ea5a6629b2bc1c9debb6f658ffc0ff3/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/99e7143acf3f75268e57bcf96f69e057/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/7c184937bd9ba708e9cc8f6e09c74865/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/d440b2a2686e344a666b51ee21fed083/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/c28e710757dc835df90cf373c10254b6/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/528e46aea09a0cdfece94c3c22097722/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/035f2e140ba92bac5be50a38005b182b/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a5faff5a23fb467eb175820b1e75180d/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/5c2285d96f8004f233ecbd51b368799b/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a88a8aebed644e341366b0b89ec7d09c/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a89e50584bdf92e42aab6930084d7b1f/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/156f039f7ab456d9bbb61aed289e48bc/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/bf803595667539413eb0c9d3507b8c15/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/d581ef2ab07337de883d8857fbbbedbb/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/f055990512d74832d7f2c2daa9559cc0/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e58b287a812dc71ca9cb0afeccb9eb86/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/a6185bc215a1a98f20a18d6223be0a68/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/b794fc4a73f924b5a52747aa27f67e23/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/3ece1bdca5a6f4e326b2b4bc77986db1/transformed/coil-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/d444e00f3b0534b29bafba7c9b1c7e86/transformed/coil-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/6886357c73da268b003d3e19ad152ac4/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/b3f44272cf53fb9959eba4a1a6d1bbea/transformed/core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/4456c09953bf0a378d307b7421674ba3/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/jonuma/.gradle/caches/8.13/transforms/cf4e1715afc2afcd7bd6dc3db00ce009/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/jonuma/.gradle/caches/8.13/transforms/67a67534196a0d0b89de62404df58d0f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/jonuma/.gradle/caches/8.13/transforms/a9dddf0ec9f15173e8871b367cb1ad4c/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b37727563d6e867fdbac568d8585d137/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b766f98fb08dfd6abe058ee449fcb1e1/transformed/lifecycle-livedata-core-2.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/8758b62a4841ce62b05f62af6fa3402e/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b6a5b129b953f87176baa0e9706bc523/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/18c34d6662f030ceb4ff7e423eee7ff2/transformed/lifecycle-viewmodel-savedstate-2.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/859c064b80f60b6f2d4b98cac377d6b3/transformed/lifecycle-viewmodel-ktx-2.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/0181b338ccdeec0b0c4062f37d40c4d1/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/jonuma/.gradle/caches/8.13/transforms/ca5d6db5115ece96818aa15166192235/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.ui:ui-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/525c413833108f949443ba2590126acd/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/1617c9e36303d9830827a2027bae9a67/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/723586c8da0a3378c4ab2eafe70a7a67/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/fcab409b6cfe6ffdc471834df5d78e75/transformed/activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/5684c1cc3a29a96a229a6a05b129f05c/transformed/activity-compose-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/1edf56cb07113c6092245778f7c561d6/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/0827858df79f10a5094117aa52bbd08c/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/e379631b4ed40cfe85149a39838699b0/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/aef47bb6bb7a936b633bba61cbe0d011/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/c2d53d921bb44409f65389689a18aad1/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/jonuma/.gradle/caches/8.13/transforms/867832d72394aa450caa7b66e5bde767/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/jonuma/.gradle/caches/8.13/transforms/8a5db5684155421d4c0644de895532e4/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/b96565d7eebd9bbc9d726a7c3f71bde4/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/935766a84da99b4567913088b7ce6792/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/jonuma/.gradle/caches/8.13/transforms/89b4ad5ec4cc6f0f31bc936719269a39/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/0c8d160001e55964da746bc743b53c17/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/4d96bf9d84a2f4296b329ca43a883713/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
 	package
-		INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
+		INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
 	android:versionName
-		INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
+		INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
 	xmlns:tools
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:3:5-51
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:3:5-51
 	android:versionCode
-		INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
+		INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
 	xmlns:android
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:11-69
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:11-69
 uses-permission#android.permission.INTERNET
-ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:4:5-66
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:4:5-66
 	android:name
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:4:22-64
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:4:22-64
 application
-ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:6:5-26:19
-INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:6:5-26:19
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /local/.gradle/caches/8.13/transforms/f894e08e14f80ab607dcec4e73a61344/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /local/.gradle/caches/8.13/transforms/f894e08e14f80ab607dcec4e73a61344/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
-MERGED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
-MERGED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /local/.gradle/caches/8.13/transforms/7e38b45702f0ee14791f8e89ee183128/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:22:5-26:19
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /local/.gradle/caches/8.13/transforms/7e38b45702f0ee14791f8e89ee183128/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:22:5-26:19
-MERGED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
-MERGED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
-MERGED from [androidx.startup:startup-runtime:1.1.1] /local/.gradle/caches/8.13/transforms/58dcfe7cfe5b754db5951bbc807b581b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
-MERGED from [androidx.startup:startup-runtime:1.1.1] /local/.gradle/caches/8.13/transforms/58dcfe7cfe5b754db5951bbc807b581b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /local/.gradle/caches/8.13/transforms/a79ef1ed9fa9caa0769410b7620132ee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /local/.gradle/caches/8.13/transforms/a79ef1ed9fa9caa0769410b7620132ee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:6:5-26:19
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:6:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e58b287a812dc71ca9cb0afeccb9eb86/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e58b287a812dc71ca9cb0afeccb9eb86/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/1617c9e36303d9830827a2027bae9a67/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/1617c9e36303d9830827a2027bae9a67/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/b96565d7eebd9bbc9d726a7c3f71bde4/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/b96565d7eebd9bbc9d726a7c3f71bde4/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/0c8d160001e55964da746bc743b53c17/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/0c8d160001e55964da746bc743b53c17/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
 	android:extractNativeLibs
-		INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
+		INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
 	android:appComponentFactory
-		ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+		ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:13:9-35
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:13:9-35
 	android:label
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:11:9-41
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:11:9-41
 	android:fullBackupContent
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:9:9-54
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:9:9-54
 	android:roundIcon
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:12:9-54
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:12:9-54
 	android:icon
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:9-43
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:9-43
 	android:allowBackup
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:7:9-35
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:7:9-35
 	android:theme
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:14:9-42
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:14:9-42
 	android:dataExtractionRules
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:8:9-65
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:8:9-65
 activity#fr.univlille.tac.lucy.presentation.activity.MusicAppActivity
-ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:15:9-25:20
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:15:9-25:20
 	android:label
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:18:13-45
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:18:13-45
 	android:exported
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:17:13-36
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:17:13-36
 	android:theme
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:19:13-46
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:19:13-46
 	android:name
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:16:13-88
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:16:13-88
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:20:13-24:29
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:20:13-24:29
 action#android.intent.action.MAIN
-ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:17-69
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:17-69
 	android:name
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:25-66
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:17-77
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:17-77
 	android:name
-		ADDED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:27-74
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:27-74
 uses-sdk
-INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
-INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
-MERGED from [androidx.compose.material3:material3-android:1.2.1] /local/.gradle/caches/8.13/transforms/2415cbd42e3b1fb0f1a5f7ba4fb51fb7/transformed/material3-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.material3:material3-android:1.2.1] /local/.gradle/caches/8.13/transforms/2415cbd42e3b1fb0f1a5f7ba4fb51fb7/transformed/material3-release/AndroidManifest.xml:20:5-44
-MERGED from [io.coil-kt:coil-compose:2.6.0] /local/.gradle/caches/8.13/transforms/8f15aca94768a096536c4fee8da4407b/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil-compose:2.6.0] /local/.gradle/caches/8.13/transforms/8f15aca94768a096536c4fee8da4407b/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil-compose-base:2.6.0] /local/.gradle/caches/8.13/transforms/af4a4c5dd7c9b081b3f56c89f49929d0/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil-compose-base:2.6.0] /local/.gradle/caches/8.13/transforms/af4a4c5dd7c9b081b3f56c89f49929d0/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /local/.gradle/caches/8.13/transforms/3bbae7bd6ad3c7ab7d977f61fda937be/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /local/.gradle/caches/8.13/transforms/3bbae7bd6ad3c7ab7d977f61fda937be/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /local/.gradle/caches/8.13/transforms/ffd136a1fe95acf869ca5c2f951c5428/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /local/.gradle/caches/8.13/transforms/ffd136a1fe95acf869ca5c2f951c5428/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-android:1.6.6] /local/.gradle/caches/8.13/transforms/cbcdd54f1fb27dd00e9c792461d95d88/transformed/material-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-android:1.6.6] /local/.gradle/caches/8.13/transforms/cbcdd54f1fb27dd00e9c792461d95d88/transformed/material-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.animation:animation-core-android:1.6.6] /local/.gradle/caches/8.13/transforms/a6315073652b2243f16cc1fc2115fb2e/transformed/animation-core-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.animation:animation-core-android:1.6.6] /local/.gradle/caches/8.13/transforms/a6315073652b2243f16cc1fc2115fb2e/transformed/animation-core-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.animation:animation-android:1.6.6] /local/.gradle/caches/8.13/transforms/d86c3ca14b5df3a10bd24883d68d89bf/transformed/animation-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.animation:animation-android:1.6.6] /local/.gradle/caches/8.13/transforms/d86c3ca14b5df3a10bd24883d68d89bf/transformed/animation-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.6] /local/.gradle/caches/8.13/transforms/fa4f170135fd9de31b6fc75f2723a202/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.6] /local/.gradle/caches/8.13/transforms/fa4f170135fd9de31b6fc75f2723a202/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.foundation:foundation-android:1.6.6] /local/.gradle/caches/8.13/transforms/7cf0faa4d557e0c24eb9dd1229ae914a/transformed/foundation-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.foundation:foundation-android:1.6.6] /local/.gradle/caches/8.13/transforms/7cf0faa4d557e0c24eb9dd1229ae914a/transformed/foundation-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.6] /local/.gradle/caches/8.13/transforms/2b349f659ae2a2d0b58a4032810dd8f5/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.6] /local/.gradle/caches/8.13/transforms/2b349f659ae2a2d0b58a4032810dd8f5/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-unit-android:1.6.6] /local/.gradle/caches/8.13/transforms/3a34c9da27a206ea69ddbcdebb086a16/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-unit-android:1.6.6] /local/.gradle/caches/8.13/transforms/3a34c9da27a206ea69ddbcdebb086a16/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-geometry-android:1.6.6] /local/.gradle/caches/8.13/transforms/5daf885084112c3ab7a4f21cb90a280a/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-geometry-android:1.6.6] /local/.gradle/caches/8.13/transforms/5daf885084112c3ab7a4f21cb90a280a/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-util-android:1.6.6] /local/.gradle/caches/8.13/transforms/2e662fd4142d3116caf033f3526a116b/transformed/ui-util-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-util-android:1.6.6] /local/.gradle/caches/8.13/transforms/2e662fd4142d3116caf033f3526a116b/transformed/ui-util-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-text-android:1.6.6] /local/.gradle/caches/8.13/transforms/ff822a0974a7bcbb21a2a8f8d13be375/transformed/ui-text-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-text-android:1.6.6] /local/.gradle/caches/8.13/transforms/ff822a0974a7bcbb21a2a8f8d13be375/transformed/ui-text-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.6] /local/.gradle/caches/8.13/transforms/1fbe78ebac2b5a05fc6b84ef2afd9668/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.6] /local/.gradle/caches/8.13/transforms/1fbe78ebac2b5a05fc6b84ef2afd9668/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-graphics-android:1.6.6] /local/.gradle/caches/8.13/transforms/eb5d5e40d79e0b31840b58f5fe164e95/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-graphics-android:1.6.6] /local/.gradle/caches/8.13/transforms/eb5d5e40d79e0b31840b58f5fe164e95/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /local/.gradle/caches/8.13/transforms/f894e08e14f80ab607dcec4e73a61344/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /local/.gradle/caches/8.13/transforms/f894e08e14f80ab607dcec4e73a61344/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /local/.gradle/caches/8.13/transforms/52e0707cbc2bfe107220cbd59c5d61b4/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /local/.gradle/caches/8.13/transforms/52e0707cbc2bfe107220cbd59c5d61b4/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /local/.gradle/caches/8.13/transforms/2663bb601f275c384752ef4a70f76eb0/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /local/.gradle/caches/8.13/transforms/2663bb601f275c384752ef4a70f76eb0/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [io.coil-kt:coil:2.6.0] /local/.gradle/caches/8.13/transforms/5cbfda88003885865d0bc69c192a425b/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil:2.6.0] /local/.gradle/caches/8.13/transforms/5cbfda88003885865d0bc69c192a425b/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil-base:2.6.0] /local/.gradle/caches/8.13/transforms/aa99bb80f8488449c2859c51d41053f6/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
-MERGED from [io.coil-kt:coil-base:2.6.0] /local/.gradle/caches/8.13/transforms/aa99bb80f8488449c2859c51d41053f6/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /local/.gradle/caches/8.13/transforms/1a1776a11925ecef9b3c7f4a18b0417f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /local/.gradle/caches/8.13/transforms/1a1776a11925ecef9b3c7f4a18b0417f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
-MERGED from [androidx.core:core-ktx:1.12.0] /local/.gradle/caches/8.13/transforms/1fe1f4ab4d6b0daaf465f240485222b5/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.core:core-ktx:1.12.0] /local/.gradle/caches/8.13/transforms/1fe1f4ab4d6b0daaf465f240485222b5/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.autofill:autofill:1.0.0] /local/.gradle/caches/8.13/transforms/29370b7e3e29ddfa39b6811f439a5090/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.autofill:autofill:1.0.0] /local/.gradle/caches/8.13/transforms/29370b7e3e29ddfa39b6811f439a5090/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /local/.gradle/caches/8.13/transforms/ffcdefa07e9f5af274945f072382163b/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /local/.gradle/caches/8.13/transforms/ffcdefa07e9f5af274945f072382163b/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /local/.gradle/caches/8.13/transforms/f361f407dfa5a84d39ed79f2f9fb302d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /local/.gradle/caches/8.13/transforms/f361f407dfa5a84d39ed79f2f9fb302d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /local/.gradle/caches/8.13/transforms/432929a2c00e7c99d45a546da2d1f758/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /local/.gradle/caches/8.13/transforms/432929a2c00e7c99d45a546da2d1f758/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.0] /local/.gradle/caches/8.13/transforms/06f8c951b0fa5356640c7e542408534d/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.0] /local/.gradle/caches/8.13/transforms/06f8c951b0fa5356640c7e542408534d/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.0] /local/.gradle/caches/8.13/transforms/37b6d8e183eb38188beb7f2169e541ee/transformed/lifecycle-livedata-core-2.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.0] /local/.gradle/caches/8.13/transforms/37b6d8e183eb38188beb7f2169e541ee/transformed/lifecycle-livedata-core-2.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.0] /local/.gradle/caches/8.13/transforms/e337c2b51711ec3eb4141feb923cba5b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.0] /local/.gradle/caches/8.13/transforms/e337c2b51711ec3eb4141feb923cba5b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.0] /local/.gradle/caches/8.13/transforms/fe53f01073facf4682a7b8b9b6a79116/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.0] /local/.gradle/caches/8.13/transforms/fe53f01073facf4682a7b8b9b6a79116/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.0] /local/.gradle/caches/8.13/transforms/21d8a3089dc418587a78f8f9dd2ea547/transformed/lifecycle-viewmodel-savedstate-2.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.0] /local/.gradle/caches/8.13/transforms/21d8a3089dc418587a78f8f9dd2ea547/transformed/lifecycle-viewmodel-savedstate-2.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.0] /local/.gradle/caches/8.13/transforms/e1859e82c1f25ae9f1572d1b78e199bf/transformed/lifecycle-viewmodel-ktx-2.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.0] /local/.gradle/caches/8.13/transforms/e1859e82c1f25ae9f1572d1b78e199bf/transformed/lifecycle-viewmodel-ktx-2.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.0] /local/.gradle/caches/8.13/transforms/5ce1c2acab3130662b4b06853f649273/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.0] /local/.gradle/caches/8.13/transforms/5ce1c2acab3130662b4b06853f649273/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
-MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /local/.gradle/caches/8.13/transforms/2a0a7152d82b507b3b718d86b73f1665/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
-MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /local/.gradle/caches/8.13/transforms/2a0a7152d82b507b3b718d86b73f1665/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.compose.ui:ui-android:1.6.6] /local/.gradle/caches/8.13/transforms/ccd11930509b6c107485536b990b218f/transformed/ui-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-android:1.6.6] /local/.gradle/caches/8.13/transforms/ccd11930509b6c107485536b990b218f/transformed/ui-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /local/.gradle/caches/8.13/transforms/7e38b45702f0ee14791f8e89ee183128/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /local/.gradle/caches/8.13/transforms/7e38b45702f0ee14791f8e89ee183128/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity:1.8.0] /local/.gradle/caches/8.13/transforms/f13e1727879aeec50349a513a14b4f22/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity:1.8.0] /local/.gradle/caches/8.13/transforms/f13e1727879aeec50349a513a14b4f22/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity-ktx:1.8.0] /local/.gradle/caches/8.13/transforms/b439865c15e2ad3d60e370ef4788d6e0/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity-ktx:1.8.0] /local/.gradle/caches/8.13/transforms/b439865c15e2ad3d60e370ef4788d6e0/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity-compose:1.8.0] /local/.gradle/caches/8.13/transforms/b2f6081f1803855135229880d504d836/transformed/activity-compose-1.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity-compose:1.8.0] /local/.gradle/caches/8.13/transforms/b2f6081f1803855135229880d504d836/transformed/activity-compose-1.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
-MERGED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
-MERGED from [androidx.room:room-ktx:2.6.1] /local/.gradle/caches/8.13/transforms/d59e619dd4b3997f207f4b7a128a6521/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.room:room-ktx:2.6.1] /local/.gradle/caches/8.13/transforms/d59e619dd4b3997f207f4b7a128a6521/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /local/.gradle/caches/8.13/transforms/dae334494f3c2bb4c552b3e84a438bb0/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /local/.gradle/caches/8.13/transforms/dae334494f3c2bb4c552b3e84a438bb0/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.sqlite:sqlite:2.4.0] /local/.gradle/caches/8.13/transforms/720fc73373e9bf5e7fb72a59e404e062/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.sqlite:sqlite:2.4.0] /local/.gradle/caches/8.13/transforms/720fc73373e9bf5e7fb72a59e404e062/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.6] /local/.gradle/caches/8.13/transforms/b9e767793d4b9eb9154e91309779531e/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.6] /local/.gradle/caches/8.13/transforms/b9e767793d4b9eb9154e91309779531e/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.runtime:runtime-android:1.6.6] /local/.gradle/caches/8.13/transforms/4bd7d4aadce801b3b1d8246f1e33b143/transformed/runtime-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.runtime:runtime-android:1.6.6] /local/.gradle/caches/8.13/transforms/4bd7d4aadce801b3b1d8246f1e33b143/transformed/runtime-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.4.0] /local/.gradle/caches/8.13/transforms/04a3c698b5b70ef8188331d809cbb88a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.4.0] /local/.gradle/caches/8.13/transforms/04a3c698b5b70ef8188331d809cbb88a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /local/.gradle/caches/8.13/transforms/05be3aaec44ffcab41bbb2064443fca9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /local/.gradle/caches/8.13/transforms/05be3aaec44ffcab41bbb2064443fca9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
-MERGED from [androidx.startup:startup-runtime:1.1.1] /local/.gradle/caches/8.13/transforms/58dcfe7cfe5b754db5951bbc807b581b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
-MERGED from [androidx.startup:startup-runtime:1.1.1] /local/.gradle/caches/8.13/transforms/58dcfe7cfe5b754db5951bbc807b581b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
-MERGED from [androidx.tracing:tracing:1.0.0] /local/.gradle/caches/8.13/transforms/bb8c66149fa80e071eb7d32567505730/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.tracing:tracing:1.0.0] /local/.gradle/caches/8.13/transforms/bb8c66149fa80e071eb7d32567505730/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.exifinterface:exifinterface:1.3.7] /local/.gradle/caches/8.13/transforms/cbf9d2bc75bd3b314eb1aea63cd558b1/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.exifinterface:exifinterface:1.3.7] /local/.gradle/caches/8.13/transforms/cbf9d2bc75bd3b314eb1aea63cd558b1/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /local/.gradle/caches/8.13/transforms/a79ef1ed9fa9caa0769410b7620132ee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /local/.gradle/caches/8.13/transforms/a79ef1ed9fa9caa0769410b7620132ee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.interpolator:interpolator:1.0.0] /local/.gradle/caches/8.13/transforms/a87c7774a39ff032add2071ce11d6f80/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.interpolator:interpolator:1.0.0] /local/.gradle/caches/8.13/transforms/a87c7774a39ff032add2071ce11d6f80/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/ec9d3bda7de1b4a213c19685a46da260/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/ec9d3bda7de1b4a213c19685a46da260/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/9f8507a514ac02c615b374360f4106c1/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/9f8507a514ac02c615b374360f4106c1/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/8ea5a6629b2bc1c9debb6f658ffc0ff3/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/8ea5a6629b2bc1c9debb6f658ffc0ff3/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/99e7143acf3f75268e57bcf96f69e057/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/99e7143acf3f75268e57bcf96f69e057/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/7c184937bd9ba708e9cc8f6e09c74865/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/7c184937bd9ba708e9cc8f6e09c74865/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/d440b2a2686e344a666b51ee21fed083/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/d440b2a2686e344a666b51ee21fed083/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/c28e710757dc835df90cf373c10254b6/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/c28e710757dc835df90cf373c10254b6/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/528e46aea09a0cdfece94c3c22097722/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/528e46aea09a0cdfece94c3c22097722/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/035f2e140ba92bac5be50a38005b182b/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/035f2e140ba92bac5be50a38005b182b/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a5faff5a23fb467eb175820b1e75180d/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a5faff5a23fb467eb175820b1e75180d/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/5c2285d96f8004f233ecbd51b368799b/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/5c2285d96f8004f233ecbd51b368799b/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a88a8aebed644e341366b0b89ec7d09c/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a88a8aebed644e341366b0b89ec7d09c/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a89e50584bdf92e42aab6930084d7b1f/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/a89e50584bdf92e42aab6930084d7b1f/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/156f039f7ab456d9bbb61aed289e48bc/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/156f039f7ab456d9bbb61aed289e48bc/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/bf803595667539413eb0c9d3507b8c15/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/bf803595667539413eb0c9d3507b8c15/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/d581ef2ab07337de883d8857fbbbedbb/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/d581ef2ab07337de883d8857fbbbedbb/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/f055990512d74832d7f2c2daa9559cc0/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/f055990512d74832d7f2c2daa9559cc0/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e58b287a812dc71ca9cb0afeccb9eb86/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e58b287a812dc71ca9cb0afeccb9eb86/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/a6185bc215a1a98f20a18d6223be0a68/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/a6185bc215a1a98f20a18d6223be0a68/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/b794fc4a73f924b5a52747aa27f67e23/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/b794fc4a73f924b5a52747aa27f67e23/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/3ece1bdca5a6f4e326b2b4bc77986db1/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/3ece1bdca5a6f4e326b2b4bc77986db1/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/d444e00f3b0534b29bafba7c9b1c7e86/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/d444e00f3b0534b29bafba7c9b1c7e86/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/6886357c73da268b003d3e19ad152ac4/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/6886357c73da268b003d3e19ad152ac4/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/b3f44272cf53fb9959eba4a1a6d1bbea/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/b3f44272cf53fb9959eba4a1a6d1bbea/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/4456c09953bf0a378d307b7421674ba3/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/4456c09953bf0a378d307b7421674ba3/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/jonuma/.gradle/caches/8.13/transforms/cf4e1715afc2afcd7bd6dc3db00ce009/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/jonuma/.gradle/caches/8.13/transforms/cf4e1715afc2afcd7bd6dc3db00ce009/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/jonuma/.gradle/caches/8.13/transforms/67a67534196a0d0b89de62404df58d0f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/jonuma/.gradle/caches/8.13/transforms/67a67534196a0d0b89de62404df58d0f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/jonuma/.gradle/caches/8.13/transforms/a9dddf0ec9f15173e8871b367cb1ad4c/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/jonuma/.gradle/caches/8.13/transforms/a9dddf0ec9f15173e8871b367cb1ad4c/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b37727563d6e867fdbac568d8585d137/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b37727563d6e867fdbac568d8585d137/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b766f98fb08dfd6abe058ee449fcb1e1/transformed/lifecycle-livedata-core-2.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b766f98fb08dfd6abe058ee449fcb1e1/transformed/lifecycle-livedata-core-2.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/8758b62a4841ce62b05f62af6fa3402e/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/8758b62a4841ce62b05f62af6fa3402e/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b6a5b129b953f87176baa0e9706bc523/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/b6a5b129b953f87176baa0e9706bc523/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/18c34d6662f030ceb4ff7e423eee7ff2/transformed/lifecycle-viewmodel-savedstate-2.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/18c34d6662f030ceb4ff7e423eee7ff2/transformed/lifecycle-viewmodel-savedstate-2.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/859c064b80f60b6f2d4b98cac377d6b3/transformed/lifecycle-viewmodel-ktx-2.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/859c064b80f60b6f2d4b98cac377d6b3/transformed/lifecycle-viewmodel-ktx-2.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/0181b338ccdeec0b0c4062f37d40c4d1/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/0181b338ccdeec0b0c4062f37d40c4d1/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/jonuma/.gradle/caches/8.13/transforms/ca5d6db5115ece96818aa15166192235/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/jonuma/.gradle/caches/8.13/transforms/ca5d6db5115ece96818aa15166192235/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/525c413833108f949443ba2590126acd/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/525c413833108f949443ba2590126acd/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/1617c9e36303d9830827a2027bae9a67/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/1617c9e36303d9830827a2027bae9a67/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/723586c8da0a3378c4ab2eafe70a7a67/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/723586c8da0a3378c4ab2eafe70a7a67/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/fcab409b6cfe6ffdc471834df5d78e75/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/fcab409b6cfe6ffdc471834df5d78e75/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/5684c1cc3a29a96a229a6a05b129f05c/transformed/activity-compose-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/5684c1cc3a29a96a229a6a05b129f05c/transformed/activity-compose-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/1edf56cb07113c6092245778f7c561d6/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/1edf56cb07113c6092245778f7c561d6/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/0827858df79f10a5094117aa52bbd08c/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/0827858df79f10a5094117aa52bbd08c/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/e379631b4ed40cfe85149a39838699b0/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/e379631b4ed40cfe85149a39838699b0/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/aef47bb6bb7a936b633bba61cbe0d011/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/aef47bb6bb7a936b633bba61cbe0d011/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/c2d53d921bb44409f65389689a18aad1/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/c2d53d921bb44409f65389689a18aad1/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/jonuma/.gradle/caches/8.13/transforms/867832d72394aa450caa7b66e5bde767/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/jonuma/.gradle/caches/8.13/transforms/867832d72394aa450caa7b66e5bde767/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/jonuma/.gradle/caches/8.13/transforms/8a5db5684155421d4c0644de895532e4/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/jonuma/.gradle/caches/8.13/transforms/8a5db5684155421d4c0644de895532e4/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/b96565d7eebd9bbc9d726a7c3f71bde4/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/b96565d7eebd9bbc9d726a7c3f71bde4/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/935766a84da99b4567913088b7ce6792/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/935766a84da99b4567913088b7ce6792/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/jonuma/.gradle/caches/8.13/transforms/89b4ad5ec4cc6f0f31bc936719269a39/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/jonuma/.gradle/caches/8.13/transforms/89b4ad5ec4cc6f0f31bc936719269a39/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/0c8d160001e55964da746bc743b53c17/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/0c8d160001e55964da746bc743b53c17/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/4d96bf9d84a2f4296b329ca43a883713/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/jonuma/.gradle/caches/8.13/transforms/4d96bf9d84a2f4296b329ca43a883713/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
 	android:targetSdkVersion
-		INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
+		INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from /home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
+		INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml
 activity#androidx.compose.ui.tooling.PreviewActivity
-ADDED from [androidx.compose.ui:ui-tooling-android:1.6.6] /local/.gradle/caches/8.13/transforms/f894e08e14f80ab607dcec4e73a61344/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e58b287a812dc71ca9cb0afeccb9eb86/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
 	android:exported
-		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.6] /local/.gradle/caches/8.13/transforms/f894e08e14f80ab607dcec4e73a61344/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e58b287a812dc71ca9cb0afeccb9eb86/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
 	android:name
-		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.6] /local/.gradle/caches/8.13/transforms/f894e08e14f80ab607dcec4e73a61344/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e58b287a812dc71ca9cb0afeccb9eb86/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
 provider#androidx.startup.InitializationProvider
-ADDED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.startup:startup-runtime:1.1.1] /local/.gradle/caches/8.13/transforms/58dcfe7cfe5b754db5951bbc807b581b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
-MERGED from [androidx.startup:startup-runtime:1.1.1] /local/.gradle/caches/8.13/transforms/58dcfe7cfe5b754db5951bbc807b581b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/b96565d7eebd9bbc9d726a7c3f71bde4/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/b96565d7eebd9bbc9d726a7c3f71bde4/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
 	tools:node
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
 	android:authorities
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
 	android:exported
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
 	android:name
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
 meta-data#androidx.emoji2.text.EmojiCompatInitializer
-ADDED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/cdff98da21f8ea6bd3b527219a3a6111/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
 permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
-		ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+		ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
 	android:name
-		ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+		ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
 permission#fr.univlille.tac.lucy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
-		ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+		ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
 	android:name
-		ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+		ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
 uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
 	android:name
-		ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+		ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
 uses-permission#fr.univlille.tac.lucy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
 	android:name
-		ADDED from [androidx.core:core:1.12.0] /local/.gradle/caches/8.13/transforms/85ce43ac1f13df5d44bef8705e1e2ae1/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+		ADDED from [androidx.core:core:1.12.0] /home/jonuma/.gradle/caches/8.13/transforms/49f95796db209e71a1aa51fda58c8487/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
 meta-data#androidx.lifecycle.ProcessLifecycleInitializer
-ADDED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.lifecycle:lifecycle-process:2.8.0] /local/.gradle/caches/8.13/transforms/a3f5810b04f3a1ddafbf077a478324d8/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:30:17-78
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.0] /home/jonuma/.gradle/caches/8.13/transforms/9dd1917a6ac050f8378137467ef764a6/transformed/lifecycle-process-2.8.0/AndroidManifest.xml:30:17-78
 activity#androidx.activity.ComponentActivity
-ADDED from [androidx.compose.ui:ui-test-manifest:1.6.6] /local/.gradle/caches/8.13/transforms/7e38b45702f0ee14791f8e89ee183128/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:23:9-25:39
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/1617c9e36303d9830827a2027bae9a67/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:23:9-25:39
 	android:exported
-		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.6] /local/.gradle/caches/8.13/transforms/7e38b45702f0ee14791f8e89ee183128/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:25:13-36
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/1617c9e36303d9830827a2027bae9a67/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:25:13-36
 	android:name
-		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.6] /local/.gradle/caches/8.13/transforms/7e38b45702f0ee14791f8e89ee183128/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:24:13-63
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/1617c9e36303d9830827a2027bae9a67/transformed/ui-test-manifest-1.6.6/AndroidManifest.xml:24:13-63
 service#androidx.room.MultiInstanceInvalidationService
-ADDED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+ADDED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
 	android:exported
-		ADDED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
 	tools:ignore
-		ADDED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
 	android:directBootAware
-		ADDED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
 	android:name
-		ADDED from [androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/83319475e9d21356e7be5187c2b9827f/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
 meta-data#androidx.profileinstaller.ProfileInstallerInitializer
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
 receiver#androidx.profileinstaller.ProfileInstallReceiver
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
 	android:enabled
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
 	android:exported
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
 	android:permission
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
 	android:directBootAware
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
 intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
 action#androidx.profileinstaller.action.INSTALL_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
 intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
 action#androidx.profileinstaller.action.SKIP_FILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
 intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
 action#androidx.profileinstaller.action.SAVE_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
 intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
 action#androidx.profileinstaller.action.BENCHMARK_OPERATION
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/5a262a72052b6f16f2a8b450b95ff449/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

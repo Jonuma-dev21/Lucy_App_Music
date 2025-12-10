@@ -8,7 +8,8 @@ interface ITunesApiService {
     @GET("search")
     suspend fun searchTracks(
         @Query("term") term: String,
-        @Query("entity") entity: String = "musicVideo"
+        @Query("entity") entity: String = "musicVideo",
+        @Query("limit") limit: Int = 200
     ): ITunesResponse
 
     @GET("search")
