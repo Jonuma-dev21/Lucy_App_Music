@@ -2,6 +2,7 @@ package fr.univlille.tac.lucy.presentation.ui.model
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.filled.*
 import androidx.compose.ui.graphics.vector.ImageVector
 
 data class BottomNavItem (
@@ -19,9 +20,9 @@ object Routes {
 
 object Constants {
     val BottomNavItems = listOf(
-        BottomNavItem("Home", Icons.AutoMirrored.Filled.List, Routes.HOME),
-        BottomNavItem("Search", Icons.AutoMirrored.Filled.List, Routes.SEARCH),
-        BottomNavItem("Library", Icons.AutoMirrored.Filled.List, Routes.LIBRARY),
-        BottomNavItem("Favorite", Icons.AutoMirrored.Filled.List, Routes.FAVORITE)
+        BottomNavItem("Home", Icons.Filled.Home, Routes.HOME),
+        BottomNavItem("Search", Icons.Filled.Search, Routes.SEARCH),
+        BottomNavItem("Library", Icons.Filled.Star, Routes.LIBRARY),
+        BottomNavItem("Favorite", Icons.Filled.Favorite, Routes.FAVORITE)
     )
 }

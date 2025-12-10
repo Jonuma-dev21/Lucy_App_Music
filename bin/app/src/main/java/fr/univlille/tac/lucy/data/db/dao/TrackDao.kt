@@ -7,6 +7,7 @@ import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import fr.univlille.tac.lucy.data.db.entities.TrackEntity
+import kotlinx.coroutines.flow.Flow
 
 
 @Dao
@@ -24,8 +25,22 @@ interface TrackDao {
     @Query("SELECT * FROM tracks WHERE id = :id LIMIT 1")
     suspend fun getTrackById(id: String): TrackEntity?
 
+    @Query("""
+        SELECT tracks.* FROM tracks
+        INNER JOIN favorites
+        ON tracks.id = favorites.trackId
+    """)
+    suspend fun getFavoriteTracks(): List<TrackEntity>
+
+    @Query("""
+    SELECT tracks.* FROM tracks
+    INNER JOIN favorites
+    ON tracks.id = favorites.trackId
+""")
+    fun getFavoriteTracksFlow(): Flow<List<TrackEntity>>
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    suspend fun insert(track: TrackEntity)
+    suspend fun insertTrack(track: TrackEntity)
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertAll(tracks: List<TrackEntity>)

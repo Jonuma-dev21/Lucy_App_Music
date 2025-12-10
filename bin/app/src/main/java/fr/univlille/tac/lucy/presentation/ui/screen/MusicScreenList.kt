@@ -17,7 +17,7 @@ import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 
 
 @Composable
-fun MusicListScreen(
+fun MusicScreenList(
     viewModel: MusicViewModel = viewModel()
 ) {
     val tracks by viewModel.topTracks.collectAsState()

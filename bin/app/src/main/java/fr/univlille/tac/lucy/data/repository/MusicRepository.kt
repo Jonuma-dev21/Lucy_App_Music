@@ -2,10 +2,13 @@ package fr.univlille.tac.lucy.data.repository
 import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.api.network.RetrofitInstance
 import fr.univlille.tac.lucy.data.api.network.RetrofitInstance.api
+import fr.univlille.tac.lucy.data.db.dao.FavoriteTrackDao
 import fr.univlille.tac.lucy.data.db.dao.TrackDao
+import fr.univlille.tac.lucy.data.db.entities.FavoriteTrack
 import fr.univlille.tac.lucy.data.mappers.toDomain
 import fr.univlille.tac.lucy.data.mappers.toEntity
 import fr.univlille.tac.lucy.domain.repository.IMusicRepository
+import kotlinx.coroutines.flow.map
 
 
 class MusicRepository (private val dao: TrackDao) {
@@ -30,7 +33,7 @@ class MusicRepository (private val dao: TrackDao) {
             ?: throw Exception("Track not found")
 
 
-        dao.insert(remote.toEntity())
+        dao.insertTrack(remote.toEntity())
 
       return remote
     }
@@ -55,5 +58,8 @@ class MusicRepository (private val dao: TrackDao) {
 
         return dao.getAllTracks().map { it.toDomain() }
     }
+
+
+
 
 }

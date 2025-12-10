@@ -8,6 +8,8 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
+import okio.IOException
+import retrofit2.HttpException
 
 class MusicViewModel(
     private val repository: MusicRepository
@@ -21,10 +23,7 @@ class MusicViewModel(
         loadTop100()
     }
 
-    /**
-     * Charge le top 100 si la base est vide, sinon renvoie le contenu local.
-     * La liste est observée en StateFlow pour l’UI.
-     */
+
     private fun loadTop100() {
         viewModelScope.launch {
             try {
@@ -32,8 +31,12 @@ class MusicViewModel(
                 _topTracks.value = result
 
                 Log.d("VM", "Top100 chargé (${result.size}) musiques")
+            } catch (e: IOException) {
+                Log.e("VM", "Erreur réseau lors du chargement du Top100", e)
+            } catch (e: HttpException) {
+                Log.e("VM", "Erreur HTTP lors du chargement du Top100", e)
             } catch (e: Exception) {
-                Log.e("VM", "Erreur chargement Top100", e)
+                Log.e("VM", "Erreur inconnue lors du chargement du Top100", e)
             }
         }
     }
