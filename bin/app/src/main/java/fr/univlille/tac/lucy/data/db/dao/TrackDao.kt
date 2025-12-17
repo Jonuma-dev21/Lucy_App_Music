@@ -14,30 +14,16 @@ import kotlinx.coroutines.flow.Flow
 interface TrackDao {
 
     @Query("SELECT * FROM tracks")
-    suspend fun getAllTracks(): List<TrackEntity>
+    fun getAllTracks(): Flow<List<TrackEntity>>
+
+    @Query("SELECT * FROM tracks WHERE isFavorite = 1")
+    fun getFavoriteTracks(): Flow<List<TrackEntity>>
 
     @Query("SELECT * FROM tracks WHERE title LIKE '%' || :name || '%' LIMIT 1")
-    suspend fun getTrackByName(name: String): TrackEntity?
-
-    @Query("SELECT COUNT(*) FROM tracks")
-    suspend fun countTracks(): Int
+    fun getTrackByName(name: String): Flow<TrackEntity?>
 
     @Query("SELECT * FROM tracks WHERE id = :id LIMIT 1")
-    suspend fun getTrackById(id: String): TrackEntity?
-
-    @Query("""
-        SELECT tracks.* FROM tracks
-        INNER JOIN favorites
-        ON tracks.id = favorites.trackId
-    """)
-    suspend fun getFavoriteTracks(): List<TrackEntity>
-
-    @Query("""
-    SELECT tracks.* FROM tracks
-    INNER JOIN favorites
-    ON tracks.id = favorites.trackId
-""")
-    fun getFavoriteTracksFlow(): Flow<List<TrackEntity>>
+    fun getTrackById(id: String): Flow<TrackEntity?>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertTrack(track: TrackEntity)
@@ -48,10 +34,10 @@ interface TrackDao {
     @Delete
     suspend fun deleteTrack(track: TrackEntity)
 
-    @Query("DELETE FROM tracks WHERE title LIKE '%' || :keyword || '%'")
-    suspend fun deleteTracksByKeyword(keyword: String)
-
     @Query("DELETE FROM tracks")
     suspend fun clearAll()
+
+    @Query("SELECT COUNT(*) FROM tracks")
+    suspend fun countTracks(): Int
 
 }

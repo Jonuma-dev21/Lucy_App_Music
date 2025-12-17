@@ -10,14 +10,14 @@ import fr.univlille.tac.lucy.data.db.entities.FavoriteTrack
 import fr.univlille.tac.lucy.data.db.entities.TrackEntity
 
 @Database(
-    entities = [TrackEntity::class, FavoriteTrack::class],
-    version = 1,
+    entities = [TrackEntity::class], // plus FavoriteTrack
+    version = 2, // version incrémentée pour migration
     exportSchema = false
 )
 abstract class LucyDatabase : RoomDatabase() {
 
     abstract fun trackDao(): TrackDao
-    abstract fun favoriteTrackDao(): FavoriteTrackDao
+    // plus de FavoriteTrackDao
 
     companion object {
         @Volatile
@@ -25,12 +25,12 @@ abstract class LucyDatabase : RoomDatabase() {
 
         fun getDatabase(context: Context): LucyDatabase {
             return INSTANCE ?: synchronized(this) {
-
                 val instance = Room.databaseBuilder(
                     context.applicationContext,
                     LucyDatabase::class.java,
                     "lucy_database"
                 )
+                    // Migration simple ou destructive si tu ne veux pas conserver l'ancien schéma
                     .fallbackToDestructiveMigration()
                     .build()
 
@@ -40,3 +40,4 @@ abstract class LucyDatabase : RoomDatabase() {
         }
     }
 }
+

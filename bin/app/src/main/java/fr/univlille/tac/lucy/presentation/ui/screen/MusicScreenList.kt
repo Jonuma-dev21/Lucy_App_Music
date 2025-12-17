@@ -30,8 +30,9 @@ fun MusicScreenList(
         items(tracks) { track ->
             TrackItem(
                 track = track,
-                onPlayClick = {},
-                onFavoriteClick = {})
+                onPlayClick = {  },
+                onFavoriteClick = { viewModel.toggleFavorite(it) }
+            )
         }
     }
 }

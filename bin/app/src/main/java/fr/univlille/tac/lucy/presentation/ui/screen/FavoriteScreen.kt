@@ -19,18 +19,18 @@ import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 fun FavoriteScreen(
     viewModel: MusicViewModel = viewModel(), navController: NavHostController
 ) {
-    val tracks by viewModel.topTracks.collectAsState()
-
+    val favorites by viewModel.favoriteTracks.collectAsState()
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
             .padding(12.dp)
     ) {
-        items(tracks) { track ->
+        items(favorites) { track ->
             TrackItem(
                 track = track,
-                onPlayClick = {},
-                onFavoriteClick = {})
+                onPlayClick = {  },
+                onFavoriteClick = { viewModel.toggleFavorite(it) }
+            )
         }
     }
 }

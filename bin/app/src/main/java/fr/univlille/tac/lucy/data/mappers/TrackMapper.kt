@@ -11,7 +11,8 @@ fun TrackEntity.toDomain() = MusicTrack(
     album = album,
     duration = duration,
     imageUrl = imageUrl,
-    previewUrl = previewUrl
+    previewUrl = previewUrl,
+    isFavorite = isFavorite
 )
 
 // Domain → Entity
@@ -22,5 +23,6 @@ fun MusicTrack.toEntity() = TrackEntity(
     album = album,
     duration = duration,
     imageUrl = imageUrl,
-    previewUrl = previewUrl
+    previewUrl = previewUrl,
+    isFavorite = isFavorite
 )

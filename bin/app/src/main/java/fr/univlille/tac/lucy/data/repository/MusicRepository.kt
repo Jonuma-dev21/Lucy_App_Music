@@ -1,4 +1,5 @@
 package fr.univlille.tac.lucy.data.repository
+import android.util.Log
 import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.api.network.RetrofitInstance
 import fr.univlille.tac.lucy.data.api.network.RetrofitInstance.api
@@ -8,58 +9,69 @@ import fr.univlille.tac.lucy.data.db.entities.FavoriteTrack
 import fr.univlille.tac.lucy.data.mappers.toDomain
 import fr.univlille.tac.lucy.data.mappers.toEntity
 import fr.univlille.tac.lucy.domain.repository.IMusicRepository
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 
 
-class MusicRepository (private val dao: TrackDao) {
+class MusicRepository(private val dao: TrackDao) {
 
-     suspend fun getTracks(term: String): List<MusicTrack> {
-        val response = RetrofitInstance.api.searchTracks(term)
-       return response.results.map { it }
+    val allTracks: Flow<List<MusicTrack>> = dao.getAllTracks()
+        .map { list -> list.map { it.toDomain() } }
+
+    val favoriteTracks: Flow<List<MusicTrack>> = dao.getFavoriteTracks()
+        .map { list -> list.map { it.toDomain() } }
+
+    fun getTrack(name: String): Flow<MusicTrack?> = dao.getTrackByName(name)
+        .map { it?.toDomain() }
+
+    suspend fun addOrUpdateTrack(track: MusicTrack) {
+        dao.insertTrack(track.toEntity())
     }
 
+    fun getTopTracks(): Flow<List<MusicTrack>> {
 
-
-   suspend fun getTrack(term: String): MusicTrack {
-
-        val local = dao.getTrackByName(term)
-        if (local != null) {
-            return local.toDomain()   // Mapper vers le domaine
+        val networkFlow: Flow<List<MusicTrack>> = flow {
+            try {
+                val response = RetrofitInstance.api.searchTracks("top")
+                emit(response.results)
+            } catch (e: Exception) {
+                emit(emptyList()) 
+            }
         }
 
 
-        val response = api.searchOneTrack(term)
-        val remote = response.results.firstOrNull()
-            ?: throw Exception("Track not found")
+        return combine(favoriteTracks, networkFlow) { favorites, apiTracks ->
+
+            val combined = apiTracks.map { track ->
+                favorites.find { it.id == track.id } ?: track
+            }
 
 
-        dao.insertTrack(remote.toEntity())
-
-      return remote
+            val missingFavorites = favorites.filter { fav -> combined.none { it.id == fav.id } }
+            (combined + missingFavorites).take(100)
+        }.flowOn(Dispatchers.IO)
     }
 
-    suspend fun getOrRefreshTop100(): List<MusicTrack> {
-
-
+    suspend fun initializeDatabaseIfEmpty() {
         val count = dao.countTracks()
-
         if (count == 0) {
-
-            val response = RetrofitInstance.api.searchTracks("top")
-
-            val tracks = response.results
-                .take(100)
-
-            dao.clearAll()
-            dao.insertAll(tracks.map { it.toEntity() })
-
-            return tracks.map { it }
+            try {
+                val response = RetrofitInstance.api.searchTracks("top")
+                val tracks = response.results
+                dao.insertAll(tracks.map { it.toEntity() })
+                Log.d("Repository", "Database initialized with ${tracks.size} tracks")
+            } catch (e: Exception) {
+                Log.e("Repository", "Impossible de charger les données initiales", e)
+            }
         }
-
-        return dao.getAllTracks().map { it.toDomain() }
     }
 
-
-
-
+    suspend fun toggleFavorite(track: MusicTrack) {
+        val updated = track.copy(isFavorite = !track.isFavorite)
+        dao.insertTrack(updated.toEntity()) // REPLACE si existe déjà
+    }
 }

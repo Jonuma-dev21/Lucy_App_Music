@@ -12,6 +12,7 @@ data class TrackEntity(
     val album: String,
     val duration: Long,
     val imageUrl: String,
-    val previewUrl: String
+    val previewUrl: String,
+    val isFavorite: Boolean = false
 )
 

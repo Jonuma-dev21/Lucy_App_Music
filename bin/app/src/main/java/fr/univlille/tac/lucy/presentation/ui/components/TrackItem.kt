@@ -80,8 +80,7 @@ fun TrackItem(
 
             IconButton(
                 onClick = {
-                    isFavorite = !isFavorite // changement d'état
-                   // onFavoriteClick(track)   // appelle la fonction du ViewModel
+                     onFavoriteClick(track)
                 }
             ) {
                 Icon(
