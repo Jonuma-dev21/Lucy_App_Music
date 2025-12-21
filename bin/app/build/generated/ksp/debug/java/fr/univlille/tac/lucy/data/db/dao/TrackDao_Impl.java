@@ -39,6 +39,8 @@ public final class TrackDao_Impl implements TrackDao {
 
   private final EntityDeletionOrUpdateAdapter<TrackEntity> __deletionAdapterOfTrackEntity;
 
+  private final SharedSQLiteStatement __preparedStmtOfUpdateFavorite;
+
   private final SharedSQLiteStatement __preparedStmtOfClearAll;
 
   public TrackDao_Impl(@NonNull final RoomDatabase __db) {
@@ -75,6 +77,17 @@ public final class TrackDao_Impl implements TrackDao {
       protected void bind(@NonNull final SupportSQLiteStatement statement,
           @NonNull final TrackEntity entity) {
         statement.bindString(1, entity.getId());
+      }
+    };
+    this.__preparedStmtOfUpdateFavorite = new SharedSQLiteStatement(__db) {
+      @Override
+      @NonNull
+      public String createQuery() {
+        final String _query = "\n"
+                + "    UPDATE tracks \n"
+                + "    SET isFavorite = ? \n"
+                + "    WHERE id = ?\n";
+        return _query;
       }
     };
     this.__preparedStmtOfClearAll = new SharedSQLiteStatement(__db) {
@@ -137,6 +150,35 @@ public final class TrackDao_Impl implements TrackDao {
           return Unit.INSTANCE;
         } finally {
           __db.endTransaction();
+        }
+      }
+    }, $completion);
+  }
+
+  @Override
+  public Object updateFavorite(final String trackId, final boolean isFavorite,
+      final Continuation<? super Unit> $completion) {
+    return CoroutinesRoom.execute(__db, true, new Callable<Unit>() {
+      @Override
+      @NonNull
+      public Unit call() throws Exception {
+        final SupportSQLiteStatement _stmt = __preparedStmtOfUpdateFavorite.acquire();
+        int _argIndex = 1;
+        final int _tmp = isFavorite ? 1 : 0;
+        _stmt.bindLong(_argIndex, _tmp);
+        _argIndex = 2;
+        _stmt.bindString(_argIndex, trackId);
+        try {
+          __db.beginTransaction();
+          try {
+            _stmt.executeUpdateDelete();
+            __db.setTransactionSuccessful();
+            return Unit.INSTANCE;
+          } finally {
+            __db.endTransaction();
+          }
+        } finally {
+          __preparedStmtOfUpdateFavorite.release(_stmt);
         }
       }
     }, $completion);

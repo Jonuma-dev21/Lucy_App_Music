@@ -34,27 +34,37 @@ class MusicRepository(private val dao: TrackDao) {
 
     fun getTopTracks(): Flow<List<MusicTrack>> {
 
-        val networkFlow: Flow<List<MusicTrack>> = flow {
+        val networkFlow: Flow<List<MusicTrack>?> = flow {
             try {
                 val response = RetrofitInstance.api.searchTracks("top")
                 emit(response.results)
             } catch (e: Exception) {
-                emit(emptyList()) 
+                emit(null)
             }
         }
 
+        return combine(
+            favoriteTracks,
+            networkFlow,
+            allTracks
+        ) { favorites, apiTracks, dbTracks ->
 
-        return combine(favoriteTracks, networkFlow) { favorites, apiTracks ->
+            val sourceTracks = apiTracks ?: dbTracks
 
-            val combined = apiTracks.map { track ->
+            val combined = sourceTracks.map { track ->
                 favorites.find { it.id == track.id } ?: track
             }
 
+            val missingFavorites =
+                favorites.filter { fav -> combined.none { it.id == fav.id } }
 
-            val missingFavorites = favorites.filter { fav -> combined.none { it.id == fav.id } }
-            (combined + missingFavorites).take(100)
+            (combined + missingFavorites)
+                .distinctBy { it.id }
+                .take(100)
+
         }.flowOn(Dispatchers.IO)
     }
+
 
     suspend fun initializeDatabaseIfEmpty() {
         val count = dao.countTracks()
@@ -71,7 +81,10 @@ class MusicRepository(private val dao: TrackDao) {
     }
 
     suspend fun toggleFavorite(track: MusicTrack) {
-        val updated = track.copy(isFavorite = !track.isFavorite)
-        dao.insertTrack(updated.toEntity()) // REPLACE si existe déjà
+        dao.updateFavorite(
+            trackId = track.id,
+            isFavorite = !track.isFavorite
+        )
     }
+
 }

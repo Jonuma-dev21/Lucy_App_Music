@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "fr.univlille.tac.lucy.app-mergeDebugResources-2:/values-v21/values-v21.xml",
+            "outputFile": "fr.univlille.tac.lucy.app-mergeDebugResources-56:/values-v21/values-v21.xml",
             "map": [
                 {
-                    "source": "/local/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/res/values-v21/values-v21.xml",
+                    "source": "/home/jonuma/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/res/values-v21/values-v21.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,13",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4",

@@ -9,150 +9,150 @@
 9        android:targetSdkVersion="36" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:4:5-66
-11-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:4:22-64
+11-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:4:5-66
+11-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:4:22-64
 12
 13    <permission
-13-->[androidx.core:core:1.13.1] /local/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+13-->[androidx.core:core:1.13.1] /home/jonuma/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
 14        android:name="fr.univlille.tac.lucy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-14-->[androidx.core:core:1.13.1] /local/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+14-->[androidx.core:core:1.13.1] /home/jonuma/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
 15        android:protectionLevel="signature" />
-15-->[androidx.core:core:1.13.1] /local/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+15-->[androidx.core:core:1.13.1] /home/jonuma/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
 16
 17    <uses-permission android:name="fr.univlille.tac.lucy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-17-->[androidx.core:core:1.13.1] /local/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
-17-->[androidx.core:core:1.13.1] /local/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+17-->[androidx.core:core:1.13.1] /home/jonuma/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.1] /home/jonuma/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
 18
 19    <application
-19-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:6:5-26:19
+19-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:6:5-26:19
 20        android:allowBackup="true"
-20-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:7:9-35
+20-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:7:9-35
 21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-21-->[androidx.core:core:1.13.1] /local/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+21-->[androidx.core:core:1.13.1] /home/jonuma/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
 22        android:dataExtractionRules="@xml/data_extraction_rules"
-22-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:8:9-65
+22-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:8:9-65
 23        android:debuggable="true"
 24        android:extractNativeLibs="false"
 25        android:fullBackupContent="@xml/backup_rules"
-25-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:9:9-54
+25-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:9:9-54
 26        android:icon="@mipmap/ic_launcher"
-26-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:9-43
+26-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:9-43
 27        android:label="@string/app_name"
-27-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:11:9-41
+27-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:11:9-41
 28        android:roundIcon="@mipmap/ic_launcher_round"
-28-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:12:9-54
+28-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:12:9-54
 29        android:supportsRtl="true"
-29-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:13:9-35
+29-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:13:9-35
 30        android:testOnly="true"
 31        android:theme="@style/Theme.Lucy" >
-31-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:14:9-42
+31-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:14:9-42
 32        <activity
-32-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:15:9-25:20
+32-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:15:9-25:20
 33            android:name="fr.univlille.tac.lucy.presentation.activity.MusicAppActivity"
-33-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:16:13-88
+33-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:16:13-88
 34            android:exported="true"
-34-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:17:13-36
+34-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:17:13-36
 35            android:label="@string/app_name"
-35-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:18:13-45
+35-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:18:13-45
 36            android:theme="@style/Theme.Lucy" >
-36-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:19:13-46
+36-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:19:13-46
 37            <intent-filter>
-37-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:20:13-24:29
+37-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:20:13-24:29
 38                <action android:name="android.intent.action.MAIN" />
-38-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:17-69
-38-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:25-66
+38-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:17-69
+38-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:25-66
 39
 40                <category android:name="android.intent.category.LAUNCHER" />
-40-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:17-77
-40-->/home/m1cc/jonas.numa.etu/Documents/M1/tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:27-74
+40-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:17-77
+40-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:27-74
 41            </intent-filter>
 42        </activity>
 43        <activity
-43-->[androidx.compose.ui:ui-tooling-android:1.7.2] /local/.gradle/caches/8.13/transforms/b535f4491d5abbd450de5dcb20fa6575/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+43-->[androidx.compose.ui:ui-tooling-android:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/b535f4491d5abbd450de5dcb20fa6575/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
 44            android:name="androidx.compose.ui.tooling.PreviewActivity"
-44-->[androidx.compose.ui:ui-tooling-android:1.7.2] /local/.gradle/caches/8.13/transforms/b535f4491d5abbd450de5dcb20fa6575/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+44-->[androidx.compose.ui:ui-tooling-android:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/b535f4491d5abbd450de5dcb20fa6575/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
 45            android:exported="true" />
-45-->[androidx.compose.ui:ui-tooling-android:1.7.2] /local/.gradle/caches/8.13/transforms/b535f4491d5abbd450de5dcb20fa6575/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+45-->[androidx.compose.ui:ui-tooling-android:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/b535f4491d5abbd450de5dcb20fa6575/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
 46
 47        <provider
-47-->[androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+47-->[androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
 48            android:name="androidx.startup.InitializationProvider"
-48-->[androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+48-->[androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
 49            android:authorities="fr.univlille.tac.lucy.androidx-startup"
-49-->[androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+49-->[androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
 50            android:exported="false" >
-50-->[androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+50-->[androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
 51            <meta-data
-51-->[androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+51-->[androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
 52                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-52-->[androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+52-->[androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
 53                android:value="androidx.startup" />
-53-->[androidx.emoji2:emoji2:1.3.0] /local/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+53-->[androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
 54            <meta-data
-54-->[androidx.lifecycle:lifecycle-process:2.8.3] /local/.gradle/caches/8.13/transforms/bcfb2986d0d39e79e9b43f7ec4cfca2e/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:29:13-31:52
+54-->[androidx.lifecycle:lifecycle-process:2.8.3] /home/jonuma/.gradle/caches/8.13/transforms/bcfb2986d0d39e79e9b43f7ec4cfca2e/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:29:13-31:52
 55                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-55-->[androidx.lifecycle:lifecycle-process:2.8.3] /local/.gradle/caches/8.13/transforms/bcfb2986d0d39e79e9b43f7ec4cfca2e/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
+55-->[androidx.lifecycle:lifecycle-process:2.8.3] /home/jonuma/.gradle/caches/8.13/transforms/bcfb2986d0d39e79e9b43f7ec4cfca2e/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
 56                android:value="androidx.startup" />
-56-->[androidx.lifecycle:lifecycle-process:2.8.3] /local/.gradle/caches/8.13/transforms/bcfb2986d0d39e79e9b43f7ec4cfca2e/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
+56-->[androidx.lifecycle:lifecycle-process:2.8.3] /home/jonuma/.gradle/caches/8.13/transforms/bcfb2986d0d39e79e9b43f7ec4cfca2e/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
 57            <meta-data
-57-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+57-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
 58                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-58-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+58-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
 59                android:value="androidx.startup" />
-59-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+59-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
 60        </provider>
 61
 62        <activity
-62-->[androidx.compose.ui:ui-test-manifest:1.7.2] /local/.gradle/caches/8.13/transforms/bd13f44b9504727a67d83ca510300e4b/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:23:9-25:39
+62-->[androidx.compose.ui:ui-test-manifest:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/bd13f44b9504727a67d83ca510300e4b/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:23:9-25:39
 63            android:name="androidx.activity.ComponentActivity"
-63-->[androidx.compose.ui:ui-test-manifest:1.7.2] /local/.gradle/caches/8.13/transforms/bd13f44b9504727a67d83ca510300e4b/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:24:13-63
+63-->[androidx.compose.ui:ui-test-manifest:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/bd13f44b9504727a67d83ca510300e4b/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:24:13-63
 64            android:exported="true" />
-64-->[androidx.compose.ui:ui-test-manifest:1.7.2] /local/.gradle/caches/8.13/transforms/bd13f44b9504727a67d83ca510300e4b/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:25:13-36
+64-->[androidx.compose.ui:ui-test-manifest:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/bd13f44b9504727a67d83ca510300e4b/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:25:13-36
 65
 66        <service
-66-->[androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+66-->[androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
 67            android:name="androidx.room.MultiInstanceInvalidationService"
-67-->[androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+67-->[androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
 68            android:directBootAware="true"
-68-->[androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+68-->[androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
 69            android:exported="false" />
-69-->[androidx.room:room-runtime:2.6.1] /local/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+69-->[androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
 70
 71        <receiver
-71-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
 72            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-72-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
 73            android:directBootAware="false"
-73-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
 74            android:enabled="true"
-74-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
 75            android:exported="true"
-75-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
 76            android:permission="android.permission.DUMP" >
-76-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
 77            <intent-filter>
-77-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
 78                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-78-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
-78-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
 79            </intent-filter>
 80            <intent-filter>
-80-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
 81                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-81-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
-81-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
 82            </intent-filter>
 83            <intent-filter>
-83-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
 84                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-84-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
-84-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
 85            </intent-filter>
 86            <intent-filter>
-86-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
 87                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-87-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
-87-->[androidx.profileinstaller:profileinstaller:1.3.1] /local/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/jonuma/.gradle/caches/8.13/transforms/71913bfebf269a16fbe61e39c55c7836/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
 88            </intent-filter>
 89        </receiver>
 90    </application>

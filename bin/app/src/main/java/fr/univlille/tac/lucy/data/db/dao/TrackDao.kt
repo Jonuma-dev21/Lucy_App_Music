@@ -31,6 +31,16 @@ interface TrackDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertAll(tracks: List<TrackEntity>)
 
+    @Query("""
+    UPDATE tracks 
+    SET isFavorite = :isFavorite 
+    WHERE id = :trackId
+""")
+    suspend fun updateFavorite(
+        trackId: String,
+        isFavorite: Boolean
+    )
+
     @Delete
     suspend fun deleteTrack(track: TrackEntity)
 

@@ -35,61 +35,67 @@ fun TrackItem(
     track: MusicTrack,
     onPlayClick: (MusicTrack) -> Unit,
     onFavoriteClick: (MusicTrack) -> Unit
-)
-{
-    Row( modifier = Modifier
-        .fillMaxWidth()
-        .padding(0.dp).background(Color.White),
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(0.dp)
+            .background(Color.White),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(0.dp)
-        ) {
+    ) {
         Spacer(modifier = Modifier.width(8.dp))
+
         AsyncImage(
             model = track.imageUrl,
             contentDescription = "Album cover",
-            modifier = Modifier.size(80.dp).background(PurpleGrey40)
-            ,
+            modifier = Modifier
+                .size(80.dp)
+                .background(PurpleGrey40),
             contentScale = ContentScale.Crop
         )
+
         Spacer(modifier = Modifier.width(8.dp))
+
         Column(
             modifier = Modifier
                 .weight(1f)
                 .padding(end = 18.dp)
         ) {
             val scrollState = rememberScrollState()
+
             Text(
                 text = track.title,
                 style = MaterialTheme.typography.titleMedium,
                 maxLines = 1,
                 overflow = TextOverflow.Clip,
-                modifier = Modifier
-                    .horizontalScroll(scrollState)
+                modifier = Modifier.horizontalScroll(scrollState)
             )
+
             Text(track.artist, style = MaterialTheme.typography.bodyMedium, color = Color.Gray)
             Text(track.album, style = MaterialTheme.typography.bodySmall, color = Color.Gray)
         }
 
-        Column(
-
-        ) {
+        Column {
             IconButton(onClick = { onPlayClick(track) }) {
                 Icon(Icons.Default.PlayArrow, contentDescription = "Play")
             }
-            var isFavorite by remember { mutableStateOf(track.isFavorite) }
 
-            IconButton(
-                onClick = {
-                     onFavoriteClick(track)
-                }
-            ) {
+            IconButton(onClick = { onFavoriteClick(track) }) {
                 Icon(
-                    imageVector = if (isFavorite) Icons.Filled.Favorite else Icons.Outlined.FavoriteBorder,
+                    imageVector =
+                        if (track.isFavorite)
+                            Icons.Filled.Favorite
+                        else
+                            Icons.Outlined.FavoriteBorder,
                     contentDescription = "Favorite",
-                    tint = if (isFavorite) Color.Green else Color.Gray
+                    tint =
+                        if (track.isFavorite)
+                            Color.Green
+                        else
+                            Color.Gray
                 )
             }
-
         }
     }
 }
