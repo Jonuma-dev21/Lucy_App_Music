@@ -1,14 +1,73 @@
 package fr.univlille.tac.lucy.presentation.ui.screen
 
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Divider
+import androidx.compose.runtime.*
+import androidx.compose.ui.*
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
-import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
+import fr.univlille.tac.lucy.presentation.ui.components.FilterItem
+import fr.univlille.tac.lucy.presentation.ui.components.SearchItem
+import fr.univlille.tac.lucy.presentation.ui.components.TrackItem
+import fr.univlille.tac.lucy.presentation.ui.model.SearchMode
+import fr.univlille.tac.lucy.presentation.viewmodel.*
 
 @Composable
-fun SearchScreen( viewModel: MusicViewModel = viewModel(), navController: NavHostController)
+fun SearchScreen(viewModel: SearchViewModel = viewModel(), navController: NavHostController)
 {
-    Text("Search Screen")
+    val query by viewModel.query.collectAsState()
+    val mode by viewModel.searchMode.collectAsState()
+    val tracks by viewModel.results.collectAsState()
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(8.dp)
+    ) {
+
+
+        FilterItem(
+            options = listOf(SearchMode.LOCAL, SearchMode.REMOTE),
+            selected = mode,
+            onSelectedChange = { viewModel.setSearchMode(it) },
+            label = {
+                when (it) {
+                    SearchMode.LOCAL -> "Local"
+                    SearchMode.REMOTE -> "Distant"
+                }
+            }
+        )
+
+
+        SearchItem(
+            query = query,
+            onQueryChange = { viewModel.updateQuery(it) }
+        )
+
+        Divider(modifier = Modifier.padding(vertical = 4.dp))
+
+        // 📃 Résultats
+        LazyColumn(
+            modifier = Modifier.weight(1f)
+        ) {
+            items(
+                items = tracks,
+                key = { it.id }
+            ) { track ->
+                TrackItem(
+                    track = track,
+                    onPlayClick = {
+                        viewModel.onTrackClicked(it)
+                    },
+                    onFavoriteClick = {
+                        viewModel.toggleFavorite(it)
+                    }
+                )
+            }
+        }
+    }
 }
 

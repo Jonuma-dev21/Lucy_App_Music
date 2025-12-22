@@ -87,4 +87,21 @@ class MusicRepository(private val dao: TrackDao) {
         )
     }
 
+    fun searchLocal(query: String): Flow<List<MusicTrack>> {
+        return dao.searchTracks(query)
+            .map { list -> list.map { it.toDomain() } }
+    }
+
+    fun searchRemote(query: String): Flow<List<MusicTrack>> = flow {
+        val response = api.searchTracks(query)
+        emit(response.results)
+    }.flowOn(Dispatchers.IO)
+
+    suspend fun insertIfNotExists(track: MusicTrack) {
+        val existe = dao.getTrackById(track.id)
+        if (existe == null) {
+            dao.insertTrack(track.toEntity())
+        }
+    }
+
 }

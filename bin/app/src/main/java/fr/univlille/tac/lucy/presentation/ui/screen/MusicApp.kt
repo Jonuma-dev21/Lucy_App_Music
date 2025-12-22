@@ -16,10 +16,11 @@ import fr.univlille.tac.lucy.presentation.navigation.BottomNavigationBar
 import fr.univlille.tac.lucy.presentation.navigation.NavGraph
 import fr.univlille.tac.lucy.presentation.ui.theme.LucyTheme
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
+import fr.univlille.tac.lucy.presentation.viewmodel.SearchViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun MusicApp(viewModel: MusicViewModel) {
+fun MusicApp(viewModel: MusicViewModel, viewModelSearch: SearchViewModel) {
 
     LucyTheme {
 
@@ -42,7 +43,8 @@ fun MusicApp(viewModel: MusicViewModel) {
                 NavGraph(
                     navController = navController,
                     padding = padding,
-                    viewModel = viewModel
+                    viewModel = viewModel,
+                    viewModelSearch = viewModelSearch
                 )
             }
         )

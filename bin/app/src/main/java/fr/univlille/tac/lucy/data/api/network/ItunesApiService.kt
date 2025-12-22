@@ -6,16 +6,16 @@ import retrofit2.http.Query
 
 interface ITunesApiService {
     @GET("search")
-    suspend fun searchTracks(
+    suspend fun search(
         @Query("term") term: String,
         @Query("entity") entity: String = "musicVideo",
-        @Query("limit") limit: Int = 200
+        @Query("limit") limit: Int = 20
     ): ITunesResponse
 
     @GET("search")
-    suspend fun searchOneTrack(
+    suspend fun searchTracks(
         @Query("term") term: String,
         @Query("media") media: String = "music",
-        @Query("limit") limit: Int = 1
+        @Query("limit") limit: Int = 10
     ): ITunesResponse
 }

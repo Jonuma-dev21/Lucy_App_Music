@@ -17,7 +17,7 @@ class MusicViewModel(
     private val repository: MusicRepository
 ) : ViewModel() {
 
-    // StateFlow exposé à l'UI
+
     val topTracks: StateFlow<List<MusicTrack>> = repository.getTopTracks()
         .stateIn(
             scope = viewModelScope,
@@ -46,8 +46,8 @@ class MusicViewModel(
     fun searchTrack(term: String) {
         viewModelScope.launch {
             try {
-                val track = repository.getTrack(term) // fonction API + fallback DB
-                // Mettre à jour topTracks ou un StateFlow séparé selon l'usage
+                val track = repository.getTrack(term)
+
             } catch (e: Exception) {
                 Log.e("MusicViewModel", "Erreur lors de la recherche du track", e)
             }

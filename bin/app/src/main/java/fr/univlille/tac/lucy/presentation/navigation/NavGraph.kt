@@ -14,13 +14,15 @@ import fr.univlille.tac.lucy.presentation.ui.screen.FavoriteScreen
 import fr.univlille.tac.lucy.presentation.ui.screen.HomeScreen
 import fr.univlille.tac.lucy.presentation.ui.screen.SearchScreen
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
+import fr.univlille.tac.lucy.presentation.viewmodel.SearchViewModel
 
 
 @Composable
 fun NavGraph(
     navController: NavHostController,
     padding: PaddingValues,
-    viewModel: MusicViewModel
+    viewModel: MusicViewModel,
+    viewModelSearch: SearchViewModel
 ) {
     NavHost(
         navController = navController,
@@ -35,7 +37,7 @@ fun NavGraph(
 
             // Search
             composable(Routes.SEARCH) {
-               SearchScreen(viewModel = viewModel, navController)
+               SearchScreen(viewModel = viewModelSearch, navController)
             }
 
             // Library

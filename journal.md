@@ -47,7 +47,7 @@ On voir tout ça dans Ces étapes :
  Appel API → Parsing JSON → Mapping → ViewModel → UI
 
 
-### Mercredi 03 Novembre
+### Mercredi 03 Décembre
 
 Aujourd’hui, mon objectif était de connecter mon repository à la base de données `LucyDatabase` ainsi qu’à l’API iTunes, afin que le repository récupère d’abord les données en local et, si elles ne sont pas trouvées, les cherche ensuite sur la base locale ou via l’API.
 
@@ -57,3 +57,50 @@ Pour respecter la clean architecture, j’ai subdivisé le package `data` en deu
 Dans `db`, je gère pour le moment les accès aux deux tables : `TrackEntity` et `FavoriteTrackEntity`.
 
 Mon objectif avant la prochaine séance est d’avoir l’ensemble correctement connecté, et d’ajouter la table `Artiste`, ainsi que potentiellement la table `Albums`.
+
+### Mardi 9 Décembre 
+J'avais des erreurs lié  à gradle et les dépendances a l'utlisation de room, le probleme venait de fait que j'utlise une version > 1.9.0, ce qui demandait une version de la bibliotheque ksp adapté .
+
+### Mercredi 10 décembre
+
+En utilisant le TD réalisé sur la navigation, j’ai mis en place la navigation de l’application **Lucy**.  
+Pour l’instant, il n’y a pas encore de gestion des boutons, mais il est possible de naviguer et de scroller correctement entre les écrans.
+
+Pour les écrans, j’en ai mis **quatre** pour l’instant :
+
+- **HomeScreen** :  
+  C’est l’écran d’accueil destiné à recevoir l’utilisateur, en lui proposant une liste de **100 musiques**.
+
+- **SearchScreen** :  
+  Pas encore implémenté, mais cet écran permettra de faire une recherche sur un `item` et d’afficher le résultat correspondant.
+
+- **LibraryScreen** :  
+  Pour l’instant vide également, mais il servira, si le temps le permet, à gérer les musiques sauvegardées et éventuellement des playlists.
+
+- **FavoriteScreen** :  
+  Pour l’instant vide aussi, il servira à gérer les musiques favorites.
+
+Pour gérer ces écrans, j’ai créé la classe **NavGraph**, située dans le package `presentation.navigation`.  
+Cette classe permet de gérer la navigation entre les quatre écrans.
+
+Un autre défi a été de configurer la classe **data.repository.MusicRepository**, tout en respectant les principes de la **Clean Architecture**.
+
+Pour passer de `MusicTrack` à `TrackEntity` et inversement, j’ai créé des **mappers** afin de séparer la logique métier entre les deux classes :  
+- `MusicTrack` est utilisé au niveau du ViewModel  
+- `TrackEntity` est utilisé au niveau de la base de données
+
+---
+
+#### Remplissage de la base de données et de l’écran d’accueil
+
+J’ai configuré `MusicRepository` de sorte qu’au lancement de l’application, **si la base de données est vide, elle soit automatiquement remplie**.
+
+Les données envoyées directement vers `presentation.viewmodel.MusicViewModel` proviennent **exclusivement de la base de données**.  
+Ainsi, toute la configuration passe d’abord par la base de données avant de faire appel à l’API.
+
+Par exemple, lors d’une recherche locale :
+- si la musique existe dans la base, elle est retournée directement ;
+- si elle n’existe pas, une requête est envoyée à l’API ;
+- la musique récupérée depuis l’API est ensuite ajoutée à la base de données.
+
+
