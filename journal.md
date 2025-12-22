@@ -54,7 +54,7 @@ Aujourd’hui, mon objectif était de connecter mon repository à la base de don
 Pour gérer les musiques favorites, j’ai créé une table `Favorite`. Ce choix est motivé par le volume de données utilisé : il est plus judicieux d’avoir une base dédiée aux favoris.
 
 Pour respecter la clean architecture, j’ai subdivisé le package `data` en deux sous-packages : `api` et `db`.  
-Dans `db`, je gère pour le moment les accès aux deux tables : `TrackEntity` et `FavoriteTrackEntity`.
+Dans `db`, je gère pour le moment les accès aux deux tables : `TrackEntity` et `FavoriteTrack`.
 
 Mon objectif avant la prochaine séance est d’avoir l’ensemble correctement connecté, et d’ajouter la table `Artiste`, ainsi que potentiellement la table `Albums`.
 
@@ -102,5 +102,98 @@ Par exemple, lors d’une recherche locale :
 - si la musique existe dans la base, elle est retournée directement ;
 - si elle n’existe pas, une requête est envoyée à l’API ;
 - la musique récupérée depuis l’API est ensuite ajoutée à la base de données.
+
+
+### Mercredi 17 Décembre 
+Avant j'ai pu configurer L'entite `FavoriteTrack` de sorte qu'il gere les favori en stockant les id des musiques favories et l'entite `TrackEntity` n'avait pas de d'attributs pour stocker le `favori` . Mais avec  ces nouvelles configurations J'ai ajoute l'attribut `isFavorite` pour pouvoir mieux gerer les favori.
+
+Pour mettre en place Les Favori j'ai du reecris les classes `trackdao` pour faire d'utiliser des `flows` au lieu de `List<TrackEntity>`.
+
+Miantenant depuis le `MusicRepository` je combine ces trois 
+- **favoriteTracks**: Qui stocke un flot de musiques avec `isFavorite=1`
+- **networkFlow**: Qui Stocke un flow créé a partir des trcak envoyer par l'Api
+- **allTracks**: Qui sctoque tous les tracks envoyer depuis la base de donnees.
+
+J'ai changer de logique pour accerder aux donnnees avant les requtes etait envoyer en local par defaut et l'Api servait de relais, maintenant cest l'inverse.
+
+#### **initialisation de la base de donnnees**.
+Depuis le lencemant de la `Musicviewmodel` avec ca fonctionne init , la base de donnes est initialiser si elle est vide.
+
+
+#### Gestion des flows
+Pour gerer Ces differnetes flows, j'ai du utliser **combine**, qui est un operateur qui permet de fusionner plusieus flows en un seul flow.
+J'ai combiner ces 3 flows, pour qua chaque modifications de lun des flows que les ecrans `FavoriteScreen` et `Homescreen` doivent etre notifier depuis un stateflow , ce staeflow est une conversion des flows envoyes depuis le repository pour que ces ecran associes a ce viewmodel soit mise a jour.
+
+Mais pour linstant j'ai un petit soucis commme je viens de  le voir avec le prof de Td lors dune demonstration c'est que quand j'ajoute un `item` en favori le bouton favori sera mise que lorsque je change d'ecran. 
+
+### Mercredi 17 décembre
+
+Auparavant, j’avais configuré l’entité `FavoriteTrack` de sorte qu’elle gère les favoris en stockant uniquement les identifiants des musiques favorites.  
+L’entité `TrackEntity` ne possédait donc pas d’attribut permettant de stocker l’état de favori.
+
+Avec les nouvelles configurations, j’ai ajouté l’attribut `isFavorite` dans `TrackEntity` afin de mieux gérer les favoris directement au niveau des musiques, tout en simplifiant la structure de la base de données.
+
+Pour mettre en place la gestion des favoris, j’ai dû réécrire les classes `TrackDao` afin d’utiliser des **Flow** au lieu de `List<TrackEntity>`.  
+Cela permet d’observer les changements en temps réel et de rendre l’interface utilisateur réactive aux modifications des données.
+
+---
+
+### Combinaison des flux dans le repository
+
+Depuis le `MusicRepository`, je combine désormais plusieurs flux afin de centraliser la gestion des données :
+
+- **favoriteTracks** :  
+  Stocke un flot de musiques dont `isFavorite = 1`, utilisé principalement pour l’écran des favoris.
+
+- **networkFlow** :  
+  Stocke un Flow créé à partir des musiques envoyées par l’API distante.
+
+- **allTracks** :  
+  Stocke l’ensemble des musiques provenant de la base de données locale.
+
+Ces différents flux sont combinés afin d’obtenir une source de données unique et cohérente, utilisée par le `MusicViewModel`.  
+Cette approche permet de maintenir la synchronisation entre la base de données locale, les données distantes et l’état des favoris.
+
+J’ai également modifié la logique d’accès aux données.  
+Auparavant, les requêtes étaient effectuées en local par défaut et l’API servait uniquement de relais.  
+Désormais, l’API est interrogée en priorité, et les données récupérées sont persistées localement afin d’être réutilisées hors connexion.
+
+---
+
+### Initialisation de la base de données
+
+Depuis le lancement du `MusicViewModel`, grâce au bloc `init`, la base de données est automatiquement initialisée si elle est vide.  
+Cette initialisation permet de garantir que l’écran d’accueil affiche des données dès le premier lancement de l’application, sans nécessiter d’action de l’utilisateur.
+
+---
+
+### Gestion des Flow et mise à jour de l’interface
+
+Pour gérer ces différents flux, j’ai utilisé l’opérateur **`combine`**, qui permet de fusionner plusieurs Flow en un seul flux observable.
+
+Les Flow provenant du repository sont ensuite convertis en `StateFlow` dans le ViewModel.  
+Ces `StateFlow` sont observés par les écrans **`HomeScreen`** et **`FavoriteScreen`**, ce qui permet une mise à jour automatique de l’interface lors de toute modification des données (ajout ou suppression d’un favori, mise à jour de la base, nouvelles données provenant de l’API).
+
+L’architecture mise en place respecte le pattern **MVVM** :
+- le repository gère la récupération et la combinaison des données ;
+- le ViewModel expose uniquement l’état à l’interface via des `StateFlow` ;
+- les écrans se contentent d’observer ces états et de déclencher des actions utilisateur.
+
+Cependant, un problème subsiste :  
+lorsqu’un élément est ajouté ou retiré des favoris, le bouton favori n’est mis à jour visuellement qu’après un changement d’écran.  
+Ce comportement a été observé lors d’une démonstration avec le professeur de TD et sera corrigé afin d’assurer une mise à jour instantanée de l’interface.
+
+### Samedi 20 décembre
+Concernant le probleme etait lié à la mise à jour des favoris, j’ai identifié la cause du problème au niveau du composable `TrackItem`. 
+Celui-ci utilisait une variable locale définie avec `remember`, destinée à stocker l’état du favori, ce qui entraînait une désynchronisation entre l’état réel des données et l’état affiché dans l’interface utilisateur.
+
+Cette approche empêchait la recomposition correcte du composable lors des changements de l’état `isFavorite` émis par le `StateFlow` de `**Musicviewmodel**`.
+
+La solution a consisté à supprimer toute gestion d’état locale dans le composable et à s’appuyer exclusivement sur le mécanisme de recomposition de Jetpack Compose, en utilisant directement la valeur `isFavorite` provenant du modèle `MusicTrack`.
+
+Grâce à cette correction, l’interface utilisateur reflète immédiatement les modifications apportées aux favoris, sans nécessiter de changement d’écran.
+
+Par ailleurs, j’ai commencé à completer l’écran **`SearchScreen`**, afin de gérer la recherche de musiques, aussi bien en local que via l’API distante.
+
 
 
