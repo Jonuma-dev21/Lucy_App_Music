@@ -57,6 +57,9 @@ MERGED from [androidx.activity:activity-ktx:1.8.0] /home/jonuma/.gradle/caches/8
 MERGED from [androidx.activity:activity-compose:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/5684c1cc3a29a96a229a6a05b129f05c/transformed/activity-compose-1.8.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
 MERGED from [androidx.room:room-ktx:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/1edf56cb07113c6092245778f7c561d6/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/ce56a233a4f11c86fc71dbfb4b6c45f6/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/a2815fa75f802a10cee21242dbcec97c/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/030dedd0122ca54fb12b5541c2635e45/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/0827858df79f10a5094117aa52bbd08c/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.sqlite:sqlite:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/e379631b4ed40cfe85149a39838699b0/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.compose.runtime:runtime-android:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/dad56b0f0573c40f8c4ba716bf41570e/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
@@ -254,6 +257,12 @@ MERGED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/
 MERGED from [androidx.room:room-runtime:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/4a7febd1a3060d427c4b017040897156/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
 MERGED from [androidx.room:room-ktx:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/1edf56cb07113c6092245778f7c561d6/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
 MERGED from [androidx.room:room-ktx:2.6.1] /home/jonuma/.gradle/caches/8.13/transforms/1edf56cb07113c6092245778f7c561d6/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/ce56a233a4f11c86fc71dbfb4b6c45f6/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/ce56a233a4f11c86fc71dbfb4b6c45f6/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/a2815fa75f802a10cee21242dbcec97c/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/a2815fa75f802a10cee21242dbcec97c/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/030dedd0122ca54fb12b5541c2635e45/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /home/jonuma/.gradle/caches/8.13/transforms/030dedd0122ca54fb12b5541c2635e45/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/0827858df79f10a5094117aa52bbd08c/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/0827858df79f10a5094117aa52bbd08c/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.sqlite:sqlite:2.4.0] /home/jonuma/.gradle/caches/8.13/transforms/e379631b4ed40cfe85149a39838699b0/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44

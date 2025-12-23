@@ -9,8 +9,10 @@ import androidx.activity.viewModels
 import androidx.lifecycle.viewmodel.compose.viewModel
 import fr.univlille.tac.lucy.data.db.LucyDatabase
 import fr.univlille.tac.lucy.data.db.dao.TrackDao
+import fr.univlille.tac.lucy.data.preference.userPreferencesDataStore
 import fr.univlille.tac.lucy.data.repository.MusicRepository
 import fr.univlille.tac.lucy.data.repository.SearchRepository
+import fr.univlille.tac.lucy.data.repository.UserPreferencesRepository
 import fr.univlille.tac.lucy.presentation.ui.screen.MusicApp
 import fr.univlille.tac.lucy.presentation.ui.screen.MusicScreenList
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
@@ -33,8 +35,13 @@ class MusicAppActivity : ComponentActivity() {
         val dao: TrackDao by lazy { database.trackDao() }
         val repository: MusicRepository by lazy { MusicRepository(dao) }
         val searchRepository: SearchRepository by lazy { SearchRepository(repository) }
+        val preferencesRepository by lazy {
+            UserPreferencesRepository(
+                dataStore = applicationContext.userPreferencesDataStore
+            )
+        }
 
-        val viewmusic: MusicViewModel by viewModels { MusicViewModelFactory(repository) }
+        val viewmusic: MusicViewModel by viewModels { MusicViewModelFactory(repository,preferencesRepository) }
         val searchViewModel: SearchViewModel by viewModels { SearchViewModelFactory(searchRepository) }
 
 

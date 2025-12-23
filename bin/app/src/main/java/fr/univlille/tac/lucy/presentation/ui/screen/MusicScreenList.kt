@@ -12,26 +12,26 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.rememberAsyncImagePainter
+import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.presentation.ui.components.TrackItem
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 
 
 @Composable
 fun MusicScreenList(
-    viewModel: MusicViewModel = viewModel()
+    tracks: List<MusicTrack>,
+    onFavoriteClick: (MusicTrack) -> Unit
 ) {
-    val tracks by viewModel.topTracks.collectAsState()
-
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
             .padding(12.dp)
     ) {
-        items(tracks) { track ->
+        items(tracks, key = { it.id }) { track ->
             TrackItem(
                 track = track,
-                onPlayClick = {  },
-                onFavoriteClick = { viewModel.toggleFavorite(it) }
+                onPlayClick = {},
+                onFavoriteClick = onFavoriteClick
             )
         }
     }

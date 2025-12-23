@@ -5,28 +5,55 @@ import fr.univlille.tac.lucy.data.repository.MusicRepository
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import fr.univlille.tac.lucy.data.api.model.SortType
+import fr.univlille.tac.lucy.data.repository.UserPreferencesRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import okio.IOException
 import retrofit2.HttpException
 
 class MusicViewModel(
-    private val repository: MusicRepository
+    private val repository: MusicRepository,
+    private val preferencesRepository: UserPreferencesRepository
 ) : ViewModel() {
 
+    val sortType: StateFlow<SortType> =
+        preferencesRepository.sortTypeFlow
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.WhileSubscribed(5_000),
+                initialValue = SortType.RECENT
+            )
 
-    val topTracks: StateFlow<List<MusicTrack>> = repository.getTopTracks()
-        .stateIn(
-            scope = viewModelScope,
-            started = SharingStarted.Lazily,
-            initialValue = emptyList()
+    val topTracks: StateFlow<List<MusicTrack>> =
+        combine(
+            repository.getTopTracks(),
+            sortType
+        ) { tracks, sort ->
+            when (sort) {
+                SortType.FAVORITE ->
+                    tracks.sortedByDescending { it.isFavorite }
+
+                SortType.ALPHANUMERIC ->
+                    tracks.sortedBy { it.title.lowercase() }
+
+                SortType.RECENT ->
+                    tracks
+            }
+        }.stateIn(
+            viewModelScope,
+            SharingStarted.Lazily,
+            emptyList()
         )
 
     val favoriteTracks: StateFlow<List<MusicTrack>> = repository.favoriteTracks
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
+
+
 
     init {
         viewModelScope.launch {
@@ -41,7 +68,11 @@ class MusicViewModel(
         }
     }
 
-
+    fun setSortType(sortType: SortType) {
+        viewModelScope.launch {
+            preferencesRepository.saveSortType(sortType)
+        }
+    }
 
     fun searchTrack(term: String) {
         viewModelScope.launch {

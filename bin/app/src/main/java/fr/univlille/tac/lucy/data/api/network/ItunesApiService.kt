@@ -9,7 +9,7 @@ interface ITunesApiService {
     suspend fun search(
         @Query("term") term: String,
         @Query("entity") entity: String = "musicVideo",
-        @Query("limit") limit: Int = 20
+        @Query("limit") limit: Int = 100
     ): ITunesResponse
 
     @GET("search")
