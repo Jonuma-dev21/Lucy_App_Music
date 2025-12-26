@@ -1,6 +1,7 @@
 package fr.univlille.tac.lucy.presentation.ui.components
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -29,20 +30,21 @@ import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.presentation.ui.theme.PurpleGrey40
 
 
-//@Preview
+
 @Composable
 fun TrackItem(
     track: MusicTrack,
     onPlayClick: (MusicTrack) -> Unit,
-    onFavoriteClick: (MusicTrack) -> Unit
+    onFavoriteClick: (MusicTrack) -> Unit,
+    onClick: (MusicTrack) -> Unit
 ) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(0.dp)
+            .clickable { onClick(track) }
+            .padding(8.dp)
             .background(Color.White),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(0.dp)
+        verticalAlignment = Alignment.CenterVertically
     ) {
         Spacer(modifier = Modifier.width(8.dp))
 
@@ -72,8 +74,8 @@ fun TrackItem(
                 modifier = Modifier.horizontalScroll(scrollState)
             )
 
-            Text(track.artist, style = MaterialTheme.typography.bodyMedium, color = Color.Gray)
-            Text(track.album, style = MaterialTheme.typography.bodySmall, color = Color.Gray)
+            Text(track.artist, color = Color.Gray)
+            Text(track.album, color = Color.Gray)
         }
 
         Column {
@@ -98,22 +100,4 @@ fun TrackItem(
             }
         }
     }
-}
-
-
-val track = MusicTrack(
-    id = "1",
-    title = "Shape of You Shape of eeedyyyyyyyyyydd  ",
-    artist = "Ed Sheeran",
-    album = "Divide",
-    isFavorite = false,
-    duration = 0,
-    imageUrl = "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/a9/78/5a/a9785a45-863f-e415-b6a9-c32bacb878ee/kn6854B74D-2x3.png/60x60bb.jpg",
-    previewUrl = ""
-)
-
-@Preview
-@Composable
-fun TrackItemPreview() {
-    TrackItem(track = track, onPlayClick = {}, onFavoriteClick = {})
 }

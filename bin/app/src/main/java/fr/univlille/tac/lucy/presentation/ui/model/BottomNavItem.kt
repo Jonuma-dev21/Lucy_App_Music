@@ -16,6 +16,9 @@ object Routes {
     const val SEARCH = "search"
     const val LIBRARY = "library"
     const val FAVORITE = "favorite"
+
+    const val DETAIL = "detail/{trackId}"
+    fun detailRoute(trackId: String) = "detail/$trackId"
 }
 
 object Constants {

@@ -7,12 +7,15 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.*
 import androidx.compose.ui.graphics.Color
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.*
+import androidx.navigation.navArgument
 import fr.univlille.tac.lucy.presentation.ui.model.Constants
 import fr.univlille.tac.lucy.presentation.ui.model.Routes
 import fr.univlille.tac.lucy.presentation.ui.screen.FavoriteScreen
 import fr.univlille.tac.lucy.presentation.ui.screen.HomeScreen
 import fr.univlille.tac.lucy.presentation.ui.screen.SearchScreen
+import fr.univlille.tac.lucy.presentation.ui.screen.TrackDetailScreen
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 import fr.univlille.tac.lucy.presentation.viewmodel.SearchViewModel
 
@@ -32,7 +35,9 @@ fun NavGraph(
 
             // Home
             composable(Routes.HOME) {
-                HomeScreen(viewModel = viewModel, navController)
+                HomeScreen(viewModel = viewModel, navController,  onTrackClick = { track ->
+                    navController.navigate(Routes.detailRoute(track.id))
+                })
             }
 
             // Search
@@ -46,8 +51,23 @@ fun NavGraph(
             }
 
             composable(Routes.FAVORITE) {
-                FavoriteScreen(viewModel = viewModel, navController)
+                FavoriteScreen(viewModel = viewModel, navController,onTrackClick = { track ->
+                    navController.navigate(Routes.detailRoute(track.id))
+                })
             }
+
+            composable(
+                route = Routes.DETAIL,
+                arguments = listOf(navArgument("trackId") { type = NavType.StringType })
+            ) { backStackEntry ->
+                val trackId = backStackEntry.arguments?.getString("trackId")!!
+                TrackDetailScreen(
+                    trackId = trackId,
+                    viewModel = viewModel,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+
         }
     )
 }

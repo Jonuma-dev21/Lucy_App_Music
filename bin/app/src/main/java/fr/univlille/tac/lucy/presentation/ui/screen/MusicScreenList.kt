@@ -20,19 +20,20 @@ import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 @Composable
 fun MusicScreenList(
     tracks: List<MusicTrack>,
-    onFavoriteClick: (MusicTrack) -> Unit
+    onFavoriteClick: (MusicTrack) -> Unit,
+    onTrackClick: (MusicTrack) -> Unit
 ) {
     LazyColumn(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(12.dp)
+        modifier = Modifier.fillMaxSize()
     ) {
         items(tracks, key = { it.id }) { track ->
             TrackItem(
                 track = track,
                 onPlayClick = {},
-                onFavoriteClick = onFavoriteClick
+                onFavoriteClick = onFavoriteClick,
+                onClick = onTrackClick
             )
         }
     }
 }
+

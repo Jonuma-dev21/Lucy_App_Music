@@ -5,27 +5,29 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
+import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.api.model.SortType
 import fr.univlille.tac.lucy.presentation.ui.components.DropdownFilterItem
+import fr.univlille.tac.lucy.presentation.ui.components.TrackDetail
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 
 @Composable
 fun HomeScreen(
     viewModel: MusicViewModel,
-    navController: NavHostController
+    navController: NavHostController,
+    onTrackClick: (MusicTrack) -> Unit
 ) {
     val tracks by viewModel.topTracks.collectAsState()
     val selectedSort by viewModel.sortType.collectAsState()
 
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(12.dp)
-    ) {
+    Column(modifier = Modifier.fillMaxSize()) {
 
         DropdownFilterItem(
             options = SortType.values().toList(),
@@ -35,13 +37,12 @@ fun HomeScreen(
             title = "Trier par"
         )
 
-        Spacer(modifier = Modifier.height(12.dp))
-
-
         MusicScreenList(
             tracks = tracks,
-            onFavoriteClick = { viewModel.toggleFavorite(it) }
+            onFavoriteClick = { viewModel.toggleFavorite(it) },
+            onTrackClick = onTrackClick
         )
     }
 }
+
 

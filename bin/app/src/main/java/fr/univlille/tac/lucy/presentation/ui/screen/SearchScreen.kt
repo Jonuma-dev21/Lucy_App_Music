@@ -49,7 +49,7 @@ fun SearchScreen(viewModel: SearchViewModel = viewModel(), navController: NavHos
 
         Divider(modifier = Modifier.padding(vertical = 4.dp))
 
-        // 📃 Résultats
+
         LazyColumn(
             modifier = Modifier.weight(1f)
         ) {
@@ -64,7 +64,8 @@ fun SearchScreen(viewModel: SearchViewModel = viewModel(), navController: NavHos
                     },
                     onFavoriteClick = {
                         viewModel.toggleFavorite(it)
-                    }
+                    },
+                    onClick = {}
                 )
             }
         }
