@@ -16,6 +16,7 @@ import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.api.model.SortType
 import fr.univlille.tac.lucy.presentation.ui.components.DropdownFilterItem
 import fr.univlille.tac.lucy.presentation.ui.components.TrackDetail
+import fr.univlille.tac.lucy.presentation.ui.components.ViewAdaptive
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 
 @Composable
@@ -37,7 +38,7 @@ fun HomeScreen(
             title = "Trier par"
         )
 
-        MusicScreenList(
+        ViewAdaptive(
             tracks = tracks,
             onFavoriteClick = { viewModel.toggleFavorite(it) },
             onTrackClick = onTrackClick

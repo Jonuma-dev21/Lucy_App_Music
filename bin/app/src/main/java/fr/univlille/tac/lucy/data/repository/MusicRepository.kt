@@ -36,6 +36,7 @@ class MusicRepository(private val dao: TrackDao) {
 
         val networkFlow: Flow<List<MusicTrack>?> = flow {
             try {
+                Log.d("NETWORK", "Appel API fetchTopTracks")
                 val response = RetrofitInstance.api.search("top")
                 emit(response.results)
             } catch (e: Exception) {

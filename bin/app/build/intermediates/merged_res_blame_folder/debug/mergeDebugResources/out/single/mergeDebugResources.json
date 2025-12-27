@@ -1,13 +1,5 @@
 [
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-mdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-mdpi/lucy_round.webp"
-    },
-    {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xhdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xhdpi/lucy.webp"
-    },
-    {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-mdpi_ic_launcher_round.webp.flat",
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-mdpi/ic_launcher_round.webp"
     },
@@ -16,48 +8,48 @@
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/drawable/ic_launcher_background.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-mdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-mdpi/lucy_foreground.webp"
-    },
-    {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/xml_backup_rules.xml.flat",
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/xml/backup_rules.xml"
-    },
-    {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-anydpi-v26_lucy_round.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-anydpi-v26/lucy_round.xml"
     },
     {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-mdpi_ic_launcher.webp.flat",
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-mdpi/ic_launcher.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xxhdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xxhdpi/lucy_round.webp"
-    },
-    {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/drawable_lucy_background.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/drawable/lucy_background.xml"
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-hdpi_lucy_foreground.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-hdpi/lucy_foreground.webp"
     },
     {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xxxhdpi/ic_launcher_round.webp"
     },
     {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-anydpi-v26_lucy_round.xml.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-anydpi-v26/lucy_round.xml"
+    },
+    {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/xml_data_extraction_rules.xml.flat",
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/xml/data_extraction_rules.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-mdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-mdpi/lucy.webp"
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/drawable_icone1.png.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/drawable/icone1.png"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxxhdpi_lucy_round.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xxxhdpi/lucy_round.webp"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/drawable_lucy_background.xml.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/drawable/lucy_background.xml"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-mdpi_lucy_round.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-mdpi/lucy_round.webp"
     },
     {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-hdpi_ic_launcher.webp.flat",
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-hdpi/ic_launcher.webp"
-    },
-    {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xhdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xhdpi/lucy_foreground.webp"
     },
     {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxxhdpi_ic_launcher.webp.flat",
@@ -72,12 +64,24 @@
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-hdpi/ic_launcher_round.webp"
     },
     {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xhdpi_lucy_foreground.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xhdpi/lucy_foreground.webp"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxxhdpi_lucy_foreground.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xxxhdpi/lucy_foreground.webp"
+    },
+    {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-hdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-hdpi/lucy.webp"
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xhdpi_lucy_round.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xhdpi/lucy_round.webp"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-mdpi_lucy.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-mdpi/lucy.webp"
     },
     {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxhdpi_ic_launcher.webp.flat",
@@ -88,20 +92,28 @@
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/drawable_icone1.png.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/drawable/icone1.png"
-    },
-    {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xxxhdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xxxhdpi/lucy.webp"
-    },
-    {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/drawable_ic_launcher_foreground.xml.flat",
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/drawable/ic_launcher_foreground.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-anydpi-v26_lucy.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-anydpi-v26/lucy.xml"
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-anydpi-v26_lucy.xml.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-anydpi-v26/lucy.xml"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-hdpi_lucy.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-hdpi/lucy.webp"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xhdpi_lucy.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xhdpi/lucy.webp"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-hdpi_lucy_round.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-hdpi/lucy_round.webp"
+    },
+    {
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-mdpi_lucy_foreground.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-mdpi/lucy_foreground.webp"
     },
     {
         "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xhdpi_ic_launcher_round.webp.flat",
@@ -112,31 +124,19 @@
         "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xxhdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xxhdpi/lucy.webp"
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxhdpi_lucy.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xxhdpi/lucy.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xxhdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xxhdpi/lucy_foreground.webp"
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxhdpi_lucy_foreground.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xxhdpi/lucy_foreground.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-hdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-hdpi/lucy_foreground.webp"
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxxhdpi_lucy.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xxxhdpi/lucy.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xhdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xhdpi/lucy_round.webp"
-    },
-    {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xxxhdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xxxhdpi/lucy_foreground.webp"
-    },
-    {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-xxxhdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-xxxhdpi/lucy_round.webp"
-    },
-    {
-        "merged": "fr.univlille.tac.lucy.app-debug-61:/mipmap-hdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-63:/mipmap-hdpi/lucy_round.webp"
+        "merged": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-debug-61:/mipmap-xxhdpi_lucy_round.webp.flat",
+        "source": "/home/jonuma/.gradle/daemon/8.13/fr.univlille.tac.lucy.app-main-63:/mipmap-xxhdpi/lucy_round.webp"
     }
 ]
