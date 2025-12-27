@@ -83,6 +83,8 @@ int drawable ic_call_decline 0x7f040006
 int drawable ic_call_decline_low 0x7f040007
 int drawable ic_launcher_background 0x7f040008
 int drawable ic_launcher_foreground 0x7f040009
+int drawable icone1 0x7f040017
+int drawable lucy_background 0x7f040018
 int drawable notification_action_background 0x7f04000a
 int drawable notification_bg 0x7f04000b
 int drawable notification_bg_low 0x7f04000c
@@ -198,6 +200,9 @@ int layout notification_template_part_chronometer 0x7f070007
 int layout notification_template_part_time 0x7f070008
 int mipmap ic_launcher 0x7f080000
 int mipmap ic_launcher_round 0x7f080001
+int mipmap lucy 0x7f080002
+int mipmap lucy_foreground 0x7f080003
+int mipmap lucy_round 0x7f080004
 int string androidx_startup 0x7f090000
 int string app_name 0x7f090001
 int string call_notification_answer_action 0x7f090002

@@ -35,12 +35,12 @@
 24        android:extractNativeLibs="false"
 25        android:fullBackupContent="@xml/backup_rules"
 25-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:9:9-54
-26        android:icon="@mipmap/ic_launcher"
-26-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:9-43
+26        android:icon="@mipmap/lucy_foreground"
+26-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:9-47
 27        android:label="@string/app_name"
 27-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:11:9-41
-28        android:roundIcon="@mipmap/ic_launcher_round"
-28-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:12:9-54
+28        android:roundIcon="@mipmap/lucy_round"
+28-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:12:9-47
 29        android:supportsRtl="true"
 29-->/home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:13:9-35
 30        android:testOnly="true"
