@@ -28,6 +28,11 @@ interface TrackDao {
     @Query("SELECT * FROM tracks WHERE title LIKE '%' || :query || '%'")
     fun searchTracks(query: String): Flow<List<TrackEntity>>
 
+    @Query("SELECT * FROM tracks WHERE id = :id LIMIT 1")
+    suspend fun getTrackByIdOnce(id: String): TrackEntity?
+
+    @Query("SELECT * FROM tracks WHERE isFavorite = 1")
+    suspend fun getFavoriteTracksOnce(): List<TrackEntity>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertTrack(track: TrackEntity)

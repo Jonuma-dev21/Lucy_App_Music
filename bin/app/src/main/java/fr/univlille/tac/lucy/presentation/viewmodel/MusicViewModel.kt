@@ -15,6 +15,7 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import okio.IOException
 import retrofit2.HttpException
+import java.io.File
 
 class MusicViewModel(
     private val repository: MusicRepository,
@@ -54,12 +55,17 @@ class MusicViewModel(
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
 
 
+    val isOnline: StateFlow<Boolean> =
+        repository.isOnline
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), true)
+
 
     init {
         viewModelScope.launch {
             repository.initializeDatabaseIfEmpty()
         }
     }
+
 
 
     fun toggleFavorite(track: MusicTrack) {
@@ -81,6 +87,17 @@ class MusicViewModel(
 
             } catch (e: Exception) {
                 Log.e("MusicViewModel", "Erreur lors de la recherche du track", e)
+            }
+        }
+    }
+
+    fun exportFavorites(onDone: (File) -> Unit, onError: (Throwable) -> Unit) {
+        viewModelScope.launch {
+            try {
+                val file = repository.exportFavoritesToJson()
+                onDone(file)
+            } catch (e: Exception) {
+                onError(e)
             }
         }
     }

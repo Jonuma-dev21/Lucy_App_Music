@@ -31,6 +31,9 @@ class SearchRepository(
         return musicRepository.searchRemote(query)
     }
 
+    suspend fun toggleFavorite(track: MusicTrack) {
+       musicRepository.toggleFavorite(track)
+    }
 
     suspend fun onTrackClicked(track: MusicTrack, isRemote: Boolean) {
         if (isRemote) {

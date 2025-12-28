@@ -62,7 +62,7 @@ class SearchViewModel(
 
     fun toggleFavorite(track: MusicTrack) {
         viewModelScope.launch {
-        // searchRepository.toggleFavorite(track)
+        searchRepository.toggleFavorite(track)
         }
     }
 }

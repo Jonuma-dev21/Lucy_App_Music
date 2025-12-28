@@ -7,6 +7,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
+import fr.univlille.tac.lucy.data.api.network.manager.NetworkManager
 import fr.univlille.tac.lucy.data.db.LucyDatabase
 import fr.univlille.tac.lucy.data.db.dao.TrackDao
 import fr.univlille.tac.lucy.data.preference.userPreferencesDataStore
@@ -33,7 +34,15 @@ class MusicAppActivity : ComponentActivity() {
 
         val database: LucyDatabase by lazy { LucyDatabase.getDatabase(applicationContext) }
         val dao: TrackDao by lazy { database.trackDao() }
-        val repository: MusicRepository by lazy { MusicRepository(dao) }
+        val networkManager by lazy { NetworkManager(applicationContext) }
+
+        val repository: MusicRepository by lazy {
+            MusicRepository(
+                dao = dao,
+                networkManager = networkManager
+            )
+        }
+
         val searchRepository: SearchRepository by lazy { SearchRepository(repository) }
         val preferencesRepository by lazy {
             UserPreferencesRepository(

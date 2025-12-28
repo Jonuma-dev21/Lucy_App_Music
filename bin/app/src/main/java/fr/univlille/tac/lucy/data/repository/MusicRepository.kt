@@ -1,8 +1,12 @@
 package fr.univlille.tac.lucy.data.repository
+import android.os.Environment
 import android.util.Log
+import com.squareup.moshi.Moshi
+import com.squareup.moshi.Types
 import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.api.network.RetrofitInstance
 import fr.univlille.tac.lucy.data.api.network.RetrofitInstance.api
+import fr.univlille.tac.lucy.data.api.network.manager.NetworkManager
 import fr.univlille.tac.lucy.data.db.dao.FavoriteTrackDao
 import fr.univlille.tac.lucy.data.db.dao.TrackDao
 import fr.univlille.tac.lucy.data.db.entities.FavoriteTrack
@@ -12,18 +16,25 @@ import fr.univlille.tac.lucy.domain.repository.IMusicRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.emitAll
+import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
+import java.io.File
 
 
-class MusicRepository(private val dao: TrackDao) {
+class MusicRepository(private val dao: TrackDao,  private val networkManager: NetworkManager) {
+
 
     val allTracks: Flow<List<MusicTrack>> = dao.getAllTracks()
         .map { list -> list.map { it.toDomain() } }
 
     val favoriteTracks: Flow<List<MusicTrack>> = dao.getFavoriteTracks()
         .map { list -> list.map { it.toDomain() } }
+
+    val isOnline: Flow<Boolean> = networkManager.isOnline
 
     fun getTrack(name: String): Flow<MusicTrack?> = dao.getTrackByName(name)
         .map { it?.toDomain() }
@@ -34,30 +45,44 @@ class MusicRepository(private val dao: TrackDao) {
 
     fun getTopTracks(): Flow<List<MusicTrack>> {
 
-        val networkFlow: Flow<List<MusicTrack>?> = flow {
-            try {
-                Log.d("NETWORK", "Appel API fetchTopTracks")
-                val response = RetrofitInstance.api.search("top")
-                emit(response.results)
-            } catch (e: Exception) {
-                emit(null)
+        val networkFlow: Flow<List<MusicTrack>?> =
+            networkManager.isOnline.flatMapLatest { online ->
+                if (online) {
+                    flow {
+                        try {
+                            Log.d("NETWORK", "Online → API")
+                            val response = RetrofitInstance.api.search("top")
+                            emit(response.results)
+                        } catch (e: Exception) {
+                            Log.e("NETWORK", "API error", e)
+                            emit(null)
+                        }
+                    }
+                } else {
+                    Log.d("NETWORK", "Offline → no API")
+                    flowOf(null)
+                }
             }
-        }
 
         return combine(
-            favoriteTracks,
-            networkFlow,
-            allTracks
+            favoriteTracks, // Room (favoris)
+            networkFlow,    // API ou null
+            allTracks       // Room (fallback)
         ) { favorites, apiTracks, dbTracks ->
 
+            // 🔹 Choix de la source
             val sourceTracks = apiTracks ?: dbTracks
 
+            // 🔹 Fusion favoris
             val combined = sourceTracks.map { track ->
                 favorites.find { it.id == track.id } ?: track
             }
 
+            // 🔹 Favoris absents de la source
             val missingFavorites =
-                favorites.filter { fav -> combined.none { it.id == fav.id } }
+                favorites.filter { fav ->
+                    combined.none { it.id == fav.id }
+                }
 
             (combined + missingFavorites)
                 .distinctBy { it.id }
@@ -67,11 +92,12 @@ class MusicRepository(private val dao: TrackDao) {
     }
 
 
+
     suspend fun initializeDatabaseIfEmpty() {
         val count = dao.countTracks()
         if (count == 0) {
             try {
-                val response = RetrofitInstance.api.searchTracks("top")
+                val response = RetrofitInstance.api.search("top")
                 val tracks = response.results
                 dao.insertAll(tracks.map { it.toEntity() })
                 Log.d("Repository", "Database initialized with ${tracks.size} tracks")
@@ -82,11 +108,23 @@ class MusicRepository(private val dao: TrackDao) {
     }
 
     suspend fun toggleFavorite(track: MusicTrack) {
-        dao.updateFavorite(
-            trackId = track.id,
-            isFavorite = !track.isFavorite
-        )
+        val existing = dao.getTrackByIdOnce(track.id)
+
+        if (existing != null) {
+
+            dao.updateFavorite(
+                trackId = track.id,
+                isFavorite = !existing.isFavorite
+            )
+        } else {
+
+            dao.insertTrack(
+                track.copy(isFavorite = true).toEntity()
+            )
+        }
     }
+
+
 
     fun searchLocal(query: String): Flow<List<MusicTrack>> {
         return dao.searchTracks(query)
@@ -103,6 +141,32 @@ class MusicRepository(private val dao: TrackDao) {
         if (existe == null) {
             dao.insertTrack(track.toEntity())
         }
+    }
+
+    suspend fun removeAll()
+    {
+        dao.clearAll()
+    }
+
+    suspend fun exportFavoritesToJson(): File {
+        val favorites = dao.getFavoriteTracksOnce()
+            .map { it.toDomain() }
+
+        val moshi = Moshi.Builder().build()
+        val type = Types.newParameterizedType(
+            List::class.java,
+            MusicTrack::class.java
+        )
+        val adapter = moshi.adapter<List<MusicTrack>>(type)
+
+        val json = adapter.indent("  ").toJson(favorites)
+
+        val downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
+
+        val file = File(downloadsDir, "lucy_favorites.json")
+        file.writeText(json)
+
+        return file
     }
 
 }
