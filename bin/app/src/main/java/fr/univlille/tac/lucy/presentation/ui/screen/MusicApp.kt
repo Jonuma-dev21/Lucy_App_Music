@@ -31,7 +31,7 @@ fun MusicApp(viewModel: MusicViewModel, viewModelSearch: SearchViewModel) {
     val isOnline by viewModel.isOnline.collectAsState()
     val snackbarHostState = remember { SnackbarHostState() }
 
-    // 🔁 Écoute les changements réseau
+
     LaunchedEffect(isOnline) {
         if (!isOnline) {
             snackbarHostState.showSnackbar("Mode hors connexion")

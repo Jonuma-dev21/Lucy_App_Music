@@ -301,3 +301,64 @@ Au lancement du `MusicViewModel` :
 
 - Tout changement de tri effectué par l’utilisateur est immédiatement sauvegardé, afin d’être restauré au prochain démarrage de l’application.
 
+### Vendredi 26 décembre 2025
+
+J’ai configuré un écran `DetailScreen` pour afficher les détails d’une musique.
+
+Dans cet écran, l’image est mieux affichée. J’ai ajouté également la durée en minutes ainsi qu’un **intent de partage** pour partager la musique. Pour l’instant, je réfléchis à d’autres options pertinentes à ajouter, comme par exemple l’ajout d’une musique dans l’écran **Library**, que je n’ai pas encore utilisé.
+
+Cet écran est ajouté dans le **graphe de navigation**, mais ce n’est pas un écran comme les autres sur lequel on peut scroller librement. Il est simplement appelé lorsqu’on clique sur un élément de la liste.
+
+### Samedi 27 décembre 2025
+
+#### Gestion des rotations d’écran
+J’ai utilisé un composable **grille** que j’avais écrit lors du TP de navigation.
+
+À partir du paramètre `LocalConfiguration.current`, j’ai configuré un composable `ViewAdaptive` qui dépend de l’orientation de l’écran et choisit automatiquement entre la vue `ListView` et la vue `GridView`.
+
+J’ai aussi créé un autre **item** plus adapté à la vue `GridView`, qui ne laisse apparaître que l’action **Favori**.
+
+#### Configuration de l’icône de l’application
+L’icône est **100 % générée par l’IA**. Je lui ai demandé de générer une icône pour mon application de musique, puis je l’ai configurée dans le projet.
+
+Lors du passage d’une orientation à une autre, comme nous utilisons un **ViewModel**, la recomposition ne déclenche pas un nouvel appel à l’API, car l’API est appelée via le **repository**, lui-même appelé depuis le ViewModel.
+
+### Dimanche 28 décembre 2025
+
+J’ai demandé à ChatGPT comment détecter la connectivité réseau. Il m’a proposé une classe qui expose un `Flow` nommé `isOnline`, que je récupère directement dans les repositories qui en ont besoin, puis dans le ViewModel correspondant.
+
+Ce flow est ensuite utilisé dans le composable principal `MusicApp`, lui-même utilisé dans l’écran `HomeScreen`. De ce fait, lorsque ce flow change, les données sont automatiquement rafraîchies, car le repository `MusicRepository` prend en compte l’état de la connectivité pour fournir les données.
+
+#### Logique
+Si la connexion est active, on envoie les données depuis l’API, sinon on utilise les données provenant de la base de données locale.
+
+Un `SnackbarHost` a été ajouté dans le `Scaffold` afin d’informer l’utilisateur, quel que soit l’écran, lorsque la connexion est coupée ou rétablie.
+
+### Lundi 29 Décembre 
+### Mise en place de l’exportation des favoris
+
+Pour exporter des favoris au format `json`, j’ai mis en place une méthode dédiée dans le repository, permettant à l’utilisateur d’exporter ses musiques favorites vers un emplacement choisi sur l’appareil.
+#### Idée générale
+La fonction `exportFavoritesToJson(uri: Uri)` repose sur le **Storage Access Framework (SAF)** d’Android. Cela permet à l’utilisateur de choisir explicitement où enregistrer le fichier (par exemple dans *Downloads*), sans avoir besoin de permissions sensibles liées au stockage. J'ai fait ce choix à cause d'un problème que j'ai rencontré précédemment concernant l'accès à au storage.
+
+#### Récupération des données
+Les musiques favorites sont récupérées depuis la base de données locale via :
+- un accès direct au `TrackDao`,
+- une conversion des entités de la base de données vers le modèle métier `MusicTrack`.
+
+#### Sérialisation en JSON
+Pour la conversion des données en JSON, j’ai utilisé la bibliothèque **Moshi** avec :
+- `KotlinJsonAdapterFactory` pour une bonne prise en charge des data classes Kotlin,
+- un `JsonAdapter` typé pour une liste de `MusicTrack`.
+
+Le JSON est généré avec une indentation afin d’être lisible et facilement réutilisable.
+
+#### Écriture du fichier
+Le contenu JSON est ensuite écrit dans le fichier grâce à un `OutputStream` obtenu depuis le `ContentResolver` et l’`Uri` fourni.  
+
+#### Avantages de cette approche
+- Aucune permission de stockage sensible requise.
+- Fichier JSON portable et lisible.
+- Fonctionnalité robuste et facilement extensible pour un futur import des favoris.
+
+Cette implémentation répond ainsi au cahier des charges concernant l’export des favoris au format JSON, tout en restant sécurisée et conforme aux recommandations Android.

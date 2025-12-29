@@ -17,7 +17,6 @@ import fr.univlille.tac.lucy.data.db.dao.TrackDao
 import fr.univlille.tac.lucy.data.db.entities.FavoriteTrack
 import fr.univlille.tac.lucy.data.mappers.toDomain
 import fr.univlille.tac.lucy.data.mappers.toEntity
-import fr.univlille.tac.lucy.data.mappers.toExport
 import fr.univlille.tac.lucy.domain.repository.IMusicRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -71,20 +70,20 @@ class MusicRepository(private val dao: TrackDao,  private val networkManager: Ne
             }
 
         return combine(
-            favoriteTracks, // Room (favoris)
-            networkFlow,    // API ou null
-            allTracks       // Room (fallback)
+            favoriteTracks,
+            networkFlow,
+            allTracks
         ) { favorites, apiTracks, dbTracks ->
 
-            // 🔹 Choix de la source
+
             val sourceTracks = apiTracks ?: dbTracks
 
-            // 🔹 Fusion favoris
+
             val combined = sourceTracks.map { track ->
                 favorites.find { it.id == track.id } ?: track
             }
 
-            // 🔹 Favoris absents de la source
+
             val missingFavorites =
                 favorites.filter { fav ->
                     combined.none { it.id == fav.id }
