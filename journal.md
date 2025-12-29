@@ -195,5 +195,109 @@ Grâce à cette correction, l’interface utilisateur reflète immédiatement le
 
 Par ailleurs, j’ai commencé à completer l’écran **`SearchScreen`**, afin de gérer la recherche de musiques, aussi bien en local que via l’API distante.
 
+### Lundi 22 décembre
 
+Pour mettre en place la **recherche**, j’ai créé une nouvelle classe de ViewModel, `SearchViewModel`, ainsi qu’un repository `SearchRepository`, afin de mieux séparer la logique métier entre les deux sources de vérité :  
+- les données utilisées directement dans l’application,  
+- et celles récupérées via `SearchScreen`.
+
+---
+
+#### Fonctionnement côté utilisateur
+
+J’ai mis en place deux types de recherches, modifiables à l’aide de boutons : **locale** et **distante**.
+
+- **Recherche locale** :  
+  L’utilisateur saisit une chaîne de caractères dans la barre de recherche. Ensuite, le `SearchRepository`, relié au `MusicRepository`, interroge la base de données afin de récupérer les musiques dont le titre contient cette chaîne.
+
+- **Recherche distante** :  
+  Le fonctionnement est un peu moins évident, car la recherche s’effectue directement via l’API. À mesure que l’utilisateur saisit une chaîne, une liste de propositions de musiques apparaît.  
+  Le point subtil est que l’utilisateur peut ajouter une musique à la base de données en la mettant en favori. Ainsi, cette musique pourra ensuite être retrouvée via la recherche locale.
+
+---
+
+#### Du côté de l’implémentation
+
+Dans `SearchViewModel`, je combine :
+- un `Flow` `query`, qui représente la chaîne actuellement saisie par l’utilisateur,
+- et le type de recherche sélectionné (`local` ou `distant`).
+
+Ainsi, dès qu’un de ces deux `Flow` change, les propositions de musiques sont automatiquement mises à jour.
+
+Avec l’aide de l’IA, j’ai pu comprendre comment implémenter un mécanisme permettant de basculer dynamiquement entre les modes **local** et **distant**.
+
+En résumé :
+- en **local**, les données proviennent de la base de données,  
+- en **distant**, l’API est appelée afin de récupérer les **10 meilleures propositions**, définies par le endpoint `search` de l’API iTunes.
+
+Extrait du code :
+
+```kotlin
+@GET("search")
+suspend fun searchTracks(
+    @Query("term") term: String,
+    @Query("media") media: String = "music",
+    @Query("limit") limit: Int = 10
+): ITunesResponse
+```
+
+### Mardi 23 décembre 2025
+
+Pour le **tri**, j’ai mis en place trois modes jusqu’à présent. L’idée était de rendre le tri fonctionnel et persistant :  
+
+1. **Recent** : mode par défaut, affiche les musiques dans l’ordre d’arrivée ou de popularité.  
+2. **Alphanumeric** : tri par ordre alphabétique sur le titre de la musique.  
+3. **Favori** : les musiques marquées comme favori apparaissent en premier.
+
+---
+
+#### Composable
+
+Avec l’aide de l’IA, j’ai créé un composable de type **menu déroulant** (`DropdownFilterItem`) qui propose à l’utilisateur de trier la liste selon les trois options ci-dessus. L’utilisateur peut ainsi changer dynamiquement l’ordre des musiques affichées dans `HomeScreen`.
+
+---
+
+#### ViewModel
+
+La logique se situe entièrement dans la classe `MusicViewModel`, où je combine deux `Flow` :
+
+- **Le choix de tri** sélectionné par l’utilisateur dans le composable.  
+- **Les données de musiques** envoyées à l’écran `Home`.
+
+Le résultat combiné est filtré et trié selon le choix sélectionné avant d’être exposé à l’UI via un `StateFlow`.
+
+Extrait du code de combinaison dans le ViewModel :
+
+```kotlin
+val topTracks: StateFlow<List<MusicTrack>> =
+    combine(
+        repository.getTopTracks(),
+        sortType
+    ) { tracks, sort ->
+        when (sort) {
+            SortType.FAVORITE -> tracks.sortedByDescending { it.isFavorite }
+            SortType.ALPHANUMERIC -> tracks.sortedBy { it.title.lowercase() }
+            SortType.RECENT -> tracks
+        }
+    }.stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
+```
+
+#### Persistance des choix
+
+Pour la persistance, j’ai utilisé `DataStore` avec l’objet `UserPreferencesKeys`
+
+```kotlin
+object UserPreferencesKeys {
+    val SORT_TYPE = stringPreferencesKey("sort_type")
+}
+```
+
+Ce dernier est accédé depuis le repository `UserPreferencesRepository`, qui gère la lecture et l’écriture des préférences locales.
+
+Au lancement du `MusicViewModel` :
+- La valeur de tri sauvegardée précédemment est récupérée depuis DataStore.
+
+- La liste des musiques affichée dans HomeScreen est automatiquement triée selon ce choix.
+
+- Tout changement de tri effectué par l’utilisateur est immédiatement sauvegardé, afin d’être restauré au prochain démarrage de l’application.
 
