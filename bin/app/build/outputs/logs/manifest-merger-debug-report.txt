@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-31:12
-INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-31:12
-INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-31:12
-INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-31:12
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-32:12
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-32:12
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-32:12
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:2:1-32:12
 MERGED from [androidx.navigation:navigation-common:2.8.8] /home/jonuma/.gradle/caches/8.13/transforms/cfad97522f221055b5c470e3da837a01/transformed/navigation-common-2.8.8/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.navigation:navigation-runtime:2.8.8] /home/jonuma/.gradle/caches/8.13/transforms/47018d543503f257f7ddd1b31c2b34bf/transformed/navigation-runtime-2.8.8/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.navigation:navigation-common-ktx:2.8.8] /home/jonuma/.gradle/caches/8.13/transforms/4089897dd2ded6d6dd09c2c31e6492eb/transformed/navigation-common-ktx-2.8.8/AndroidManifest.xml:2:1-7:12
@@ -90,9 +90,13 @@ uses-permission#android.permission.INTERNET
 ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:6:5-66
 	android:name
 		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:6:22-64
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:7:5-81
+	android:name
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:7:22-78
 application
-ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:9:5-29:19
-INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:9:5-29:19
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:5-30:19
+INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:5-30:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/b535f4491d5abbd450de5dcb20fa6575/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.7.2] /home/jonuma/.gradle/caches/8.13/transforms/b535f4491d5abbd450de5dcb20fa6575/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/jonuma/.gradle/caches/8.13/transforms/7295b7c93715ffb3539a89e33bde50b0/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
@@ -116,41 +120,41 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /home/jonuma/.gradle/caches
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.1] /home/jonuma/.gradle/caches/8.13/transforms/3efb10e6c166e13d619ac5457d6cad5c/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:16:9-35
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:17:9-35
 	android:label
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:14:9-41
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:15:9-41
 	android:fullBackupContent
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:12:9-54
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:13:9-54
 	android:roundIcon
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:15:9-47
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:16:9-47
 	android:icon
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:13:9-47
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:14:9-47
 	android:allowBackup
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:10:9-35
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:11:9-35
 	android:theme
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:17:9-42
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:18:9-42
 	android:dataExtractionRules
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:11:9-65
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:12:9-65
 activity#fr.univlille.tac.lucy.presentation.activity.MusicAppActivity
-ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:18:9-28:20
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:19:9-29:20
 	android:label
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:13-45
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:22:13-45
 	android:exported
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:20:13-36
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:21:13-36
 	android:theme
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:22:13-46
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:13-46
 	android:name
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:19:13-88
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:20:13-88
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:23:13-27:29
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:24:13-28:29
 action#android.intent.action.MAIN
-ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:24:17-69
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:25:17-69
 	android:name
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:24:25-66
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:25:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:26:17-77
+ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:27:17-77
 	android:name
-		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:26:27-74
+		ADDED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml:27:27-74
 uses-sdk
 INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /home/jonuma/Documents/Master1/Devops/S1/Tac/tac_2026_numa_jonas/bin/app/src/main/AndroidManifest.xml

@@ -1,5 +1,6 @@
 package fr.univlille.tac.lucy.data.mappers
 
+import fr.univlille.tac.lucy.data.api.model.FavoriteExport
 import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.db.entities.TrackEntity
 
@@ -25,4 +26,14 @@ fun MusicTrack.toEntity() = TrackEntity(
     imageUrl = imageUrl,
     previewUrl = previewUrl,
     isFavorite = isFavorite
+)
+
+fun MusicTrack.toExport() = FavoriteExport(
+    id = id,
+    title = title,
+    artist = artist,
+    album = album,
+    duration = duration,
+    imageUrl = imageUrl,
+    previewUrl = previewUrl
 )

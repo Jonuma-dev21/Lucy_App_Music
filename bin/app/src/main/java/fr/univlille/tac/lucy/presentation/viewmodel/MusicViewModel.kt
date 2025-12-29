@@ -1,5 +1,6 @@
 package fr.univlille.tac.lucy.presentation.viewmodel
 
+import android.net.Uri
 import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.repository.MusicRepository
 import android.util.Log
@@ -91,14 +92,11 @@ class MusicViewModel(
         }
     }
 
-    fun exportFavorites(onDone: (File) -> Unit, onError: (Throwable) -> Unit) {
+
+    fun exportFavorites(uri: Uri) {
         viewModelScope.launch {
-            try {
-                val file = repository.exportFavoritesToJson()
-                onDone(file)
-            } catch (e: Exception) {
-                onError(e)
-            }
+            repository.exportFavoritesToJson(uri)
         }
     }
+
 }

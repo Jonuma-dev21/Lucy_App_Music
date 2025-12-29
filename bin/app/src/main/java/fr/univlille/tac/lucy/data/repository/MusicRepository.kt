@@ -1,8 +1,13 @@
 package fr.univlille.tac.lucy.data.repository
+import android.content.Context
+import android.net.Uri
 import android.os.Environment
 import android.util.Log
+import androidx.compose.ui.platform.LocalContext
 import com.squareup.moshi.Moshi
 import com.squareup.moshi.Types
+import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
+import fr.univlille.tac.lucy.data.api.model.FavoriteExport
 import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.data.api.network.RetrofitInstance
 import fr.univlille.tac.lucy.data.api.network.RetrofitInstance.api
@@ -12,6 +17,7 @@ import fr.univlille.tac.lucy.data.db.dao.TrackDao
 import fr.univlille.tac.lucy.data.db.entities.FavoriteTrack
 import fr.univlille.tac.lucy.data.mappers.toDomain
 import fr.univlille.tac.lucy.data.mappers.toEntity
+import fr.univlille.tac.lucy.data.mappers.toExport
 import fr.univlille.tac.lucy.domain.repository.IMusicRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -25,7 +31,7 @@ import kotlinx.coroutines.flow.map
 import java.io.File
 
 
-class MusicRepository(private val dao: TrackDao,  private val networkManager: NetworkManager) {
+class MusicRepository(private val dao: TrackDao,  private val networkManager: NetworkManager, private val context: Context) {
 
 
     val allTracks: Flow<List<MusicTrack>> = dao.getAllTracks()
@@ -148,25 +154,29 @@ class MusicRepository(private val dao: TrackDao,  private val networkManager: Ne
         dao.clearAll()
     }
 
-    suspend fun exportFavoritesToJson(): File {
+    suspend fun exportFavoritesToJson(uri: Uri) {
         val favorites = dao.getFavoriteTracksOnce()
             .map { it.toDomain() }
 
-        val moshi = Moshi.Builder().build()
+        val moshi = Moshi.Builder()
+            .add(KotlinJsonAdapterFactory())
+            .build()
+
         val type = Types.newParameterizedType(
             List::class.java,
             MusicTrack::class.java
         )
+
         val adapter = moshi.adapter<List<MusicTrack>>(type)
 
         val json = adapter.indent("  ").toJson(favorites)
 
-        val downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
-
-        val file = File(downloadsDir, "lucy_favorites.json")
-        file.writeText(json)
-
-        return file
+        context.contentResolver.openOutputStream(uri)?.use { output ->
+            output.write(json.toByteArray())
+        }
     }
+
+
+
 
 }

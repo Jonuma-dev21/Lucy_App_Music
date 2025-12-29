@@ -39,7 +39,8 @@ class MusicAppActivity : ComponentActivity() {
         val repository: MusicRepository by lazy {
             MusicRepository(
                 dao = dao,
-                networkManager = networkManager
+                networkManager = networkManager,
+                context = applicationContext
             )
         }
 
