@@ -42,7 +42,11 @@ fun NavGraph(
 
             // Search
             composable(Routes.SEARCH) {
-               SearchScreen(viewModel = viewModelSearch, navController)
+               SearchScreen(viewModel = viewModelSearch, navController,onTrackClick = { track ->
+                   viewModelSearch.onTrackClicked(track)
+                   navController.navigate(Routes.detailRoute(track.id))
+
+               } )
             }
 
             // Library

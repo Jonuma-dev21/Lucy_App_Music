@@ -9,6 +9,7 @@ import androidx.compose.ui.*
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
+import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.presentation.ui.components.FilterItem
 import fr.univlille.tac.lucy.presentation.ui.components.SearchItem
 import fr.univlille.tac.lucy.presentation.ui.components.TrackItem
@@ -16,7 +17,7 @@ import fr.univlille.tac.lucy.presentation.ui.model.SearchMode
 import fr.univlille.tac.lucy.presentation.viewmodel.*
 
 @Composable
-fun SearchScreen(viewModel: SearchViewModel = viewModel(), navController: NavHostController)
+fun SearchScreen(viewModel: SearchViewModel = viewModel(), navController: NavHostController,onTrackClick: (MusicTrack) -> Unit)
 {
     val query by viewModel.query.collectAsState()
     val mode by viewModel.searchMode.collectAsState()
@@ -65,7 +66,7 @@ fun SearchScreen(viewModel: SearchViewModel = viewModel(), navController: NavHos
                     onFavoriteClick = {
                         viewModel.toggleFavorite(it)
                     },
-                    onClick = {}
+                    onClick = onTrackClick
                 )
             }
         }

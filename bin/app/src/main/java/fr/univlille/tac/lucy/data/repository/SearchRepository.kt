@@ -38,6 +38,7 @@ class SearchRepository(
     suspend fun onTrackClicked(track: MusicTrack, isRemote: Boolean) {
         if (isRemote) {
             musicRepository.insertIfNotExists(track)
+
         }
     }
 }

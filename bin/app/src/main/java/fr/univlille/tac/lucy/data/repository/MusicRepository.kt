@@ -92,7 +92,7 @@ class MusicRepository(private val dao: TrackDao,  private val networkManager: Ne
 
             (combined + missingFavorites)
                 .distinctBy { it.id }
-                .take(100)
+
 
         }.flowOn(Dispatchers.IO)
     }
@@ -143,7 +143,7 @@ class MusicRepository(private val dao: TrackDao,  private val networkManager: Ne
     }.flowOn(Dispatchers.IO)
 
     suspend fun insertIfNotExists(track: MusicTrack) {
-        val existe = dao.getTrackById(track.id)
+        val existe = dao.getTrackByIdOnce(track.id)
         if (existe == null) {
             dao.insertTrack(track.toEntity())
         }

@@ -52,6 +52,14 @@ class MusicViewModel(
             emptyList()
         )
 
+    val allTracks: StateFlow<List<MusicTrack>> =
+        repository.allTracks
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.Lazily,
+                initialValue = emptyList()
+            )
+
     val favoriteTracks: StateFlow<List<MusicTrack>> = repository.favoriteTracks
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
 
