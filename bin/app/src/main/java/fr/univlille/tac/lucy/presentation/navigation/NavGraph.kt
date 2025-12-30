@@ -36,6 +36,7 @@ fun NavGraph(
             // Home
             composable(Routes.HOME) {
                 HomeScreen(viewModel = viewModel, navController,  onTrackClick = { track ->
+                    viewModel.onTrackClicked(track)
                     navController.navigate(Routes.detailRoute(track.id))
                 })
             }

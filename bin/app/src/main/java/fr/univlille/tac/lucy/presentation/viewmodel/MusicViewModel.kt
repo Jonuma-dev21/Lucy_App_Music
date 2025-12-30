@@ -8,6 +8,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import fr.univlille.tac.lucy.data.api.model.SortType
 import fr.univlille.tac.lucy.data.repository.UserPreferencesRepository
+import fr.univlille.tac.lucy.presentation.ui.model.SearchMode
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -71,11 +72,21 @@ class MusicViewModel(
 
     init {
         viewModelScope.launch {
-            repository.initializeDatabaseIfEmpty()
+           // repository.initializeDatabaseIfEmpty()
         }
     }
 
+    fun loadData(){
+        viewModelScope.launch {
+             repository.initializeDatabaseIfEmpty()
+        }
+    }
 
+    fun onTrackClicked(track: MusicTrack) {
+        viewModelScope.launch {
+            repository.insertIfNotExists(track)
+        }
+    }
 
     fun toggleFavorite(track: MusicTrack) {
         viewModelScope.launch {

@@ -27,22 +27,40 @@ fun HomeScreen(
 ) {
     val tracks by viewModel.topTracks.collectAsState()
     val selectedSort by viewModel.sortType.collectAsState()
+    val isOnline by viewModel.isOnline.collectAsState()
 
-    Column(modifier = Modifier.fillMaxSize()) {
+    if (tracks.isEmpty()) {
+        Text(
+            text = if (isOnline)
+                "Chargement des données…"
+            else
+                "Pas de données à afficher (hors connexion)"
 
-        DropdownFilterItem(
-            options = SortType.values().toList(),
-            selected = selectedSort,
-            onSelectedChange = { viewModel.setSortType(it) },
-            label = { it.name.lowercase().replaceFirstChar(Char::uppercase) },
-            title = "Trier par"
         )
+        if(isOnline)
+        {
+            viewModel.loadData()
+        }
+    }
+    else {
 
-        ViewAdaptive(
-            tracks = tracks,
-            onFavoriteClick = { viewModel.toggleFavorite(it) },
-            onTrackClick = onTrackClick
-        )
+
+        Column(modifier = Modifier.fillMaxSize()) {
+
+            DropdownFilterItem(
+                options = SortType.values().toList(),
+                selected = selectedSort,
+                onSelectedChange = { viewModel.setSortType(it) },
+                label = { it.name.lowercase().replaceFirstChar(Char::uppercase) },
+                title = "Trier par"
+            )
+
+            ViewAdaptive(
+                tracks = tracks,
+                onFavoriteClick = { viewModel.toggleFavorite(it) },
+                onTrackClick = onTrackClick
+            )
+        }
     }
 }
 
