@@ -362,3 +362,17 @@ Le contenu JSON est ensuite écrit dans le fichier grâce à un `OutputStream` o
 - Fonctionnalité robuste et facilement extensible pour un futur import des favoris.
 
 Cette implémentation répond ainsi au cahier des charges concernant l’export des favoris au format JSON, tout en restant sécurisée et conforme aux recommandations Android.
+
+### 30 Décembre 2025
+Je réperais, les informations que le cahuer de charges exigait et les mettait en place.
+Commme j'avais déja implémenter les exportations de favori, j'ai ajouter l'importation des favori
+
+Après je me suis concentré sur la doncumentation en faisant les diagrammes de packages et de classes et les diagrammmes de Séquences.
+
+J'en ai fait deux pour les diagrammes de séquence parce que j'ai Juger, Pour deux Viewmodels indépendamts cela en valait le coup.
+
+### 31 Décembre 2025
+J'ai fini par tout rédiger sur la documentation, j'ai fait des mises en formes de quelques composantes à l'aide l'IA.
+Générer l'apk, faire la Démo.
+
+**NB: Concernant le nombre de commit demandé dans le cahier de charges, je n'était pas au courant, moi j'aime faire des commit que lorsqque cela focntionne, sinon Vous pourriez voir dans le journal tout ce que j'ai fait**
