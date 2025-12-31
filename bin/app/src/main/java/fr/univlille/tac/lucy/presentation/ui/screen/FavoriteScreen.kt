@@ -2,6 +2,7 @@ package fr.univlille.tac.lucy.presentation.ui.screen
 
 
 import android.widget.Toast
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
@@ -26,6 +27,7 @@ import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.presentation.ui.components.TrackDetail
 import fr.univlille.tac.lucy.presentation.ui.components.TrackItem
 import fr.univlille.tac.lucy.presentation.ui.components.ViewAdaptive
+import fr.univlille.tac.lucy.presentation.ui.model.Routes
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 
 @Composable
@@ -34,6 +36,13 @@ fun FavoriteScreen(
     navController: NavHostController,
     onTrackClick: (MusicTrack) -> Unit
 ) {
+
+    BackHandler {
+        navController.navigate(Routes.HOME) {
+            popUpTo(Routes.HOME) { inclusive = true }
+        }
+    }
+
     val favorites by viewModel.favoriteTracks.collectAsState()
     val launcher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.CreateDocument("application/json")
@@ -52,12 +61,7 @@ fun FavoriteScreen(
             }
         }
 
-    if (favorites.isEmpty()) {
-        Text(
-            text="Pas de favori"
-        )
-        }
-    else{
+
             Column(modifier = Modifier.fillMaxSize()) {
                 Row(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -79,12 +83,19 @@ fun FavoriteScreen(
                     }
 
                 }
-                ViewAdaptive(
-                    tracks = favorites,
-                    onFavoriteClick = { viewModel.toggleFavorite(it) },
-                    onTrackClick = onTrackClick
-                )
+
+                if (favorites.isEmpty()) {
+                    Text(
+                        text = "Pas de favori"
+                    )
+                } else {
+                    ViewAdaptive(
+                        tracks = favorites,
+                        onFavoriteClick = { viewModel.toggleFavorite(it) },
+                        onTrackClick = onTrackClick
+                    )
+                }
             }
-        }
+
 }
 

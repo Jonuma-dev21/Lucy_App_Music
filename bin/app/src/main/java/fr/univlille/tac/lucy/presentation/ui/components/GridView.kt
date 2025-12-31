@@ -20,11 +20,15 @@ fun GridView(
         columns = GridCells.Fixed(2),
         modifier = Modifier
             .fillMaxSize()
-            .padding(8.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp)
+            .padding(12.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        contentPadding = PaddingValues(bottom = 16.dp)
     ) {
-        items(tracks, key = { it.id }) { track ->
+        items(
+            items = tracks,
+            key = { it.id }
+        ) { track ->
             TrackGridItem(
                 track = track,
                 onFavoriteClick = onFavoriteClick,

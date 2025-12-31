@@ -70,12 +70,7 @@ class MusicViewModel(
             .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), true)
 
 
-    init {
-        viewModelScope.launch {
-           // repository.initializeDatabaseIfEmpty()
-        }
-    }
-
+   
     fun loadData(){
         viewModelScope.launch {
              repository.initializeDatabaseIfEmpty()

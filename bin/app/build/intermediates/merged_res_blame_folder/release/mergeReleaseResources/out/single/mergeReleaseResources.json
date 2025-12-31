@@ -1,138 +1,138 @@
 [
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xhdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xhdpi/lucy_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-hdpi/ic_launcher.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxxhdpi/ic_launcher_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/drawable/ic_launcher_foreground.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-anydpi-v26_lucy.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-anydpi-v26/lucy.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxhdpi_lucy.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxhdpi/lucy.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxhdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxhdpi/lucy_foreground.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/xml_data_extraction_rules.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/xml/data_extraction_rules.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-mdpi_lucy_foreground.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-mdpi/lucy_foreground.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-mdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-mdpi/lucy.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-mdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-mdpi/lucy_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxxhdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxxhdpi/lucy.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxhdpi_lucy_foreground.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxhdpi/lucy_foreground.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-hdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-hdpi/lucy.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xhdpi_lucy.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xhdpi/lucy.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-mdpi_ic_launcher.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-mdpi/ic_launcher.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xhdpi_lucy_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xhdpi/lucy_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xhdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xhdpi/lucy_foreground.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-hdpi_lucy.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-hdpi/lucy.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxhdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxhdpi/lucy_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-hdpi_lucy_foreground.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-hdpi/lucy_foreground.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xhdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xhdpi/lucy.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/drawable_ic_launcher_background.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/drawable/ic_launcher_background.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-hdpi/ic_launcher.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-hdpi_lucy_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-hdpi/lucy_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxhdpi/ic_launcher_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxhdpi_ic_launcher.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxhdpi/ic_launcher.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xhdpi/ic_launcher.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-anydpi-v26_lucy_round.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-anydpi-v26/lucy_round.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-mdpi_lucy.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-mdpi/lucy.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-mdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-mdpi/lucy_foreground.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xhdpi_ic_launcher_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xhdpi/ic_launcher_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-anydpi-v26_lucy.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-anydpi-v26/lucy.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/drawable_ic_launcher_background.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/drawable/ic_launcher_background.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/xml_backup_rules.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/xml/backup_rules.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/drawable_ic_launcher_foreground.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/drawable/ic_launcher_foreground.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/drawable_lucy_background.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/drawable/lucy_background.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxxhdpi_ic_launcher.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxxhdpi/ic_launcher.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-hdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-hdpi/lucy_foreground.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xhdpi_lucy_foreground.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xhdpi/lucy_foreground.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xhdpi/ic_launcher.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/xml_data_extraction_rules.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/xml/data_extraction_rules.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-mdpi/ic_launcher.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxxhdpi_lucy_foreground.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxxhdpi/lucy_foreground.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxhdpi_lucy_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxhdpi/lucy_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxhdpi_lucy.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxhdpi/lucy.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxxhdpi_lucy.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxxhdpi/lucy.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/xml_backup_rules.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/xml/backup_rules.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-hdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-hdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-hdpi/lucy_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-anydpi-v26_lucy_round.xml.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-anydpi-v26/lucy_round.xml"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-hdpi/ic_launcher_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-mdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-xxxhdpi_lucy_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-xxxhdpi/lucy_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxxhdpi_lucy_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxxhdpi/lucy_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/mipmap-mdpi_ic_launcher_round.webp.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/mipmap-mdpi/ic_launcher_round.webp"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-mdpi_lucy_round.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-mdpi/lucy_round.webp"
     },
     {
-        "merged": "fr.univlille.tac.lucy.app-release-57:/drawable_lucy_background.xml.flat",
-        "source": "fr.univlille.tac.lucy.app-main-58:/drawable/lucy_background.xml"
+        "merged": "fr.univlille.tac.lucy.app-release-58:/mipmap-xxxhdpi_lucy_foreground.webp.flat",
+        "source": "fr.univlille.tac.lucy.app-main-59:/mipmap-xxxhdpi/lucy_foreground.webp"
     }
 ]

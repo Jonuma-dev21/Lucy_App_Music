@@ -12,6 +12,7 @@ MERGED from [androidx.navigation:navigation-compose:2.8.8] /home/jonuma/.gradle/
 MERGED from [androidx.activity:activity:1.8.0] /home/jonuma/.gradle/caches/8.13/transforms/723586c8da0a3378c4ab2eafe70a7a67/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/ec9d3bda7de1b4a213c19685a46da260/transformed/material3-release/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/7c184937bd9ba708e9cc8f6e09c74865/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e32b8a4e108df0774ef7eb5b28724161/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/99e7143acf3f75268e57bcf96f69e057/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
 MERGED from [io.coil-kt:coil-compose:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/9f8507a514ac02c615b374360f4106c1/transformed/coil-compose-2.6.0/AndroidManifest.xml:2:1-7:12
 MERGED from [io.coil-kt:coil-compose-base:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/8ea5a6629b2bc1c9debb6f658ffc0ff3/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:2:1-7:12
@@ -167,6 +168,8 @@ MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/jonuma/.g
 MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/jonuma/.gradle/caches/8.13/transforms/ec9d3bda7de1b4a213c19685a46da260/transformed/material3-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/7c184937bd9ba708e9cc8f6e09c74865/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.material:material-icons-core-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/7c184937bd9ba708e9cc8f6e09c74865/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e32b8a4e108df0774ef7eb5b28724161/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/e32b8a4e108df0774ef7eb5b28724161/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/99e7143acf3f75268e57bcf96f69e057/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.material:material-ripple-android:1.6.6] /home/jonuma/.gradle/caches/8.13/transforms/99e7143acf3f75268e57bcf96f69e057/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
 MERGED from [io.coil-kt:coil-compose:2.6.0] /home/jonuma/.gradle/caches/8.13/transforms/9f8507a514ac02c615b374360f4106c1/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44

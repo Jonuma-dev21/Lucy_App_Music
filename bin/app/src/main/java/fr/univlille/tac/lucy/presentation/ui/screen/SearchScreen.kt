@@ -1,5 +1,6 @@
 package fr.univlille.tac.lucy.presentation.ui.screen
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -15,12 +16,19 @@ import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.presentation.ui.components.FilterItem
 import fr.univlille.tac.lucy.presentation.ui.components.SearchItem
 import fr.univlille.tac.lucy.presentation.ui.components.TrackItem
+import fr.univlille.tac.lucy.presentation.ui.model.Routes
 import fr.univlille.tac.lucy.presentation.ui.model.SearchMode
 import fr.univlille.tac.lucy.presentation.viewmodel.*
 
 @Composable
 fun SearchScreen(viewModel: SearchViewModel = viewModel(), navController: NavHostController,onTrackClick: (MusicTrack) -> Unit)
 {
+    BackHandler {
+        navController.navigate(Routes.HOME) {
+            popUpTo(Routes.HOME) { inclusive = true }
+        }
+    }
+
     val query by viewModel.query.collectAsState()
     val mode by viewModel.searchMode.collectAsState()
     val tracks by viewModel.results.collectAsState()

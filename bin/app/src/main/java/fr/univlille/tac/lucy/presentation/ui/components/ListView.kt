@@ -5,6 +5,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import fr.univlille.tac.lucy.data.api.model.MusicTrack
 
 
@@ -15,9 +16,16 @@ fun ListView(
     onTrackClick: (MusicTrack) -> Unit
 ) {
     LazyColumn(
-        modifier = Modifier.fillMaxSize()
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(vertical = 4.dp),
+        verticalArrangement = Arrangement.spacedBy(4.dp),
+        contentPadding = PaddingValues(bottom = 16.dp)
     ) {
-        items(tracks, key = { it.id }) { track ->
+        items(
+            items = tracks,
+            key = { it.id }
+        ) { track ->
             TrackItem(
                 track = track,
                 onPlayClick = {},
@@ -27,4 +35,5 @@ fun ListView(
         }
     }
 }
+
 

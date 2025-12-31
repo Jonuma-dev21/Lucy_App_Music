@@ -1,4 +1,4 @@
-```mermaid
+
 ---
 config:
   theme: neutral
@@ -111,4 +111,4 @@ direction TB
     HomeScreen --> MusicViewModel
     FavoriteScreen --> MusicViewModel
     SearchScreen --> SearchViewModel
-```
+

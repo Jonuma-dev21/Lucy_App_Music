@@ -2,8 +2,10 @@ package fr.univlille.tac.lucy.presentation.ui.screen
 
 import android.content.res.Configuration
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
@@ -19,6 +21,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.stringResource
@@ -60,28 +63,43 @@ fun MusicApp(viewModel: MusicViewModel, viewModelSearch: SearchViewModel) {
         Scaffold(
             modifier = Modifier.fillMaxSize(),
             snackbarHost = { SnackbarHost(snackbarHostState) },
+
             topBar = {
                 TopAppBar(
-                    title = { Text(stringResource(R.string.app_name)) },
+                    title = {
+                        Text(
+                            text = stringResource(R.string.app_name),
+                            style = MaterialTheme.typography.titleLarge
+                        )
+                    },
                     colors = TopAppBarDefaults.topAppBarColors(
-                        containerColor = Color.White
+                        containerColor = MaterialTheme.colorScheme.surface
                     ),
-                    modifier = Modifier.height(if (isLandscape) 72.dp else 104.dp)
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(if (isLandscape) 70.dp else 104.dp)
+                        .shadow(4.dp)
                 )
             },
+
             bottomBar = {
-                BottomNavigationBar(navController = navController,
-                    modifier = Modifier.height(if (isLandscape) 72.dp else 104.dp)
-                    )
-            },
-            content = { padding ->
-                NavGraph(
+                BottomNavigationBar(
                     navController = navController,
-                    padding = padding,
-                    viewModel = viewModel,
-                    viewModelSearch = viewModelSearch
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(if (isLandscape) 76.dp else 104.dp)
+                        .shadow(8.dp)
                 )
             }
-        )
+
+        ) { padding ->
+            NavGraph(
+                navController = navController,
+                padding = padding,
+                viewModel = viewModel,
+                viewModelSearch = viewModelSearch
+            )
+        }
     }
+
 }

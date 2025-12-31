@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "fr.univlille.tac.lucy.app-mergeReleaseResources-55:/values-sl/values-sl.xml",
+            "outputFile": "fr.univlille.tac.lucy.app-mergeReleaseResources-56:/values-sl/values-sl.xml",
             "map": [
                 {
                     "source": "/home/jonuma/.gradle/caches/8.13/transforms/ec9d3bda7de1b4a213c19685a46da260/transformed/material3-release/res/values-sl/values-sl.xml",

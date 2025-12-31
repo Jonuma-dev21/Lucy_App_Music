@@ -14,6 +14,9 @@ fun TrackDetailScreen(
     viewModel: MusicViewModel,
     onBack: () -> Unit
 ) {
+
+
+
     val tracks by viewModel.allTracks.collectAsState()
     val track = tracks.find { it.id == trackId }
 
@@ -28,3 +31,4 @@ fun TrackDetailScreen(
         onClose = onBack
     )
 }
+

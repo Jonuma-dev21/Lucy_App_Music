@@ -208,6 +208,19 @@
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
   <library
+      name="androidx.compose.material:material-icons-extended-android:1.6.6@aar"
+      jars="/home/jonuma/.gradle/caches/8.13/transforms/e32b8a4e108df0774ef7eb5b28724161/transformed/material-icons-extended-release/jars/classes.jar"
+      resolved="androidx.compose.material:material-icons-extended-android:1.6.6"
+      folder="/home/jonuma/.gradle/caches/8.13/transforms/e32b8a4e108df0774ef7eb5b28724161/transformed/material-icons-extended-release"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
       name="androidx.compose.material:material-ripple-android:1.6.6@aar"
       jars="/home/jonuma/.gradle/caches/8.13/transforms/99e7143acf3f75268e57bcf96f69e057/transformed/material-ripple-release/jars/classes.jar"
       resolved="androidx.compose.material:material-ripple-android:1.6.6"
