@@ -127,6 +127,8 @@ fun TrackDetail(
                 )
             }
 
+            PreviewPlayerButton(track.previewUrl)
+
         }
 
 

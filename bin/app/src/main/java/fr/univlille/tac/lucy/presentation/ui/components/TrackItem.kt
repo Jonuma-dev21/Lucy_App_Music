@@ -75,9 +75,7 @@ fun TrackItem(
         }
 
         Column {
-            IconButton(onClick = { onPlayClick(track) }) {
-                Icon(Icons.Default.PlayArrow, contentDescription = "Play")
-            }
+            PreviewPlayerButton(track.previewUrl)
 
             IconButton(onClick = { onFavoriteClick(track) }) {
                 Icon(

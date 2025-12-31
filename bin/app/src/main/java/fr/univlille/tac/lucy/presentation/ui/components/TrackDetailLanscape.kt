@@ -106,6 +106,7 @@ fun TrackDetailLandscape(
                     Icon(imageVector = Icons.Outlined.OpenInNew, contentDescription = "Ouvrir")
                 }
 
+                PreviewPlayerButton(track.previewUrl)
 
             }
 
