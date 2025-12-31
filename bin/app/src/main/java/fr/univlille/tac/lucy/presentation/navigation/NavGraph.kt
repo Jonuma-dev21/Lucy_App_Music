@@ -78,9 +78,10 @@ fun NavGraph(
 }
 
 @Composable
-fun BottomNavigationBar(navController: NavHostController) {
+fun BottomNavigationBar(navController: NavHostController,modifier: Modifier) {
     NavigationBar(
-        containerColor = Color(0xFF0F9D58)
+        containerColor = Color(0xFF0F9D58),
+        modifier = modifier
     ) {
         val navBackStackEntry by navController.currentBackStackEntryAsState()
         val currentRoute = navBackStackEntry?.destination?.route

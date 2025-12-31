@@ -1,5 +1,6 @@
 package fr.univlille.tac.lucy.presentation.ui.components
 
+import android.util.Log
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
@@ -43,14 +44,14 @@ fun TrackItem(
     ) {
         Spacer(modifier = Modifier.width(8.dp))
 
-        AsyncImage(
-            model = track.imageUrl,
-            contentDescription = "Album cover",
+
+        ResolutionImage(track, 400,
             modifier = Modifier
                 .size(80.dp)
-                .background(PurpleGrey40),
-            contentScale = ContentScale.Crop
-        )
+                .background(PurpleGrey40))
+
+        Log.d("IMAGE_URL", track.imageUrl.withArtworkSize(300))
+
 
         Spacer(modifier = Modifier.width(8.dp))
 

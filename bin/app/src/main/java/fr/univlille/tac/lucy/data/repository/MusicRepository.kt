@@ -175,6 +175,31 @@ class MusicRepository(private val dao: TrackDao,  private val networkManager: Ne
         }
     }
 
+    suspend fun importFavoritesFromJson(uri: Uri) {
+        val moshi = Moshi.Builder()
+            .add(KotlinJsonAdapterFactory())
+            .build()
+
+        val type = Types.newParameterizedType(
+            List::class.java,
+            MusicTrack::class.java
+        )
+
+        val adapter = moshi.adapter<List<MusicTrack>>(type)
+
+        val json = context.contentResolver
+            .openInputStream(uri)
+            ?.bufferedReader()
+            ?.use { it.readText() }
+            ?: return
+
+        val tracks = adapter.fromJson(json) ?: return
+
+        tracks.forEach { track ->
+            val favoriteTrack = track.copy(isFavorite = true)
+            dao.insertTrack(favoriteTrack.toEntity())
+        }
+    }
 
 
 

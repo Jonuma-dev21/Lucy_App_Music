@@ -46,14 +46,10 @@ fun TrackDetail(
     ) {
 
 
-        AsyncImage(
-            model = track.imageUrl,
-            contentDescription = "Album cover",
-            modifier = Modifier
-                .size(240.dp)
-                .background(PurpleGrey40),
-            contentScale = ContentScale.Crop
-        )
+       ResolutionImage(track, 800,
+           modifier = Modifier
+           .size(240.dp)
+           .background(PurpleGrey40))
 
         Spacer(modifier = Modifier.height(16.dp))
 
@@ -68,7 +64,7 @@ fun TrackDetail(
 
         Spacer(modifier = Modifier.height(8.dp))
 
-        // ⏱️ Durée
+
         Text(
             text = "Durée : ${formatDuration(track.duration)}",
             style = MaterialTheme.typography.bodySmall,
@@ -77,15 +73,12 @@ fun TrackDetail(
 
         Spacer(modifier = Modifier.height(24.dp))
 
-        // =====================
-        // 🔘 ACTIONS PRINCIPALES
-        // =====================
+
         Row(
             horizontalArrangement = Arrangement.spacedBy(24.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
 
-            // ❤️ Favori
             IconButton(onClick = { onFavoriteClick(track) }) {
                 Icon(
                     imageVector =
@@ -102,7 +95,7 @@ fun TrackDetail(
                 )
             }
 
-            // Partager
+
             IconButton(
                 onClick = {
                     val shareIntent = Intent(Intent.ACTION_SEND).apply {
@@ -130,7 +123,7 @@ fun TrackDetail(
                 Icon(Icons.Default.Add, contentDescription = "Ouvrir")
             }
 
-            // 📋 Copier le titre
+
             IconButton(
                 onClick = {
                     val clipboard =

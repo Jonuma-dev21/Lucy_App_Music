@@ -8,11 +8,19 @@ class SearchRepository(
     private val musicRepository: MusicRepository
 ) {
 
+    val isOnline = musicRepository.isOnline
+
     fun search(
         query: String,
-        isRemote: Boolean
+        isRemote: Boolean,
+        isOnline: Boolean
     ): Flow<List<MusicTrack>> {
         if (query.isBlank()) {
+            return flowOf(emptyList())
+        }
+
+
+        if (!isOnline && isRemote) {
             return flowOf(emptyList())
         }
 
@@ -22,6 +30,7 @@ class SearchRepository(
             searchLocal(query)
         }
     }
+
 
     private fun searchLocal(query: String): Flow<List<MusicTrack>> {
         return musicRepository.searchLocal(query)
@@ -41,5 +50,7 @@ class SearchRepository(
 
         }
     }
+
+
 }
 

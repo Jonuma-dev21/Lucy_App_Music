@@ -1,6 +1,8 @@
 package fr.univlille.tac.lucy.presentation.ui.screen
 
+import android.content.res.Configuration
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
@@ -18,7 +20,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
 import androidx.navigation.compose.rememberNavController
 import fr.univlille.tac.lucy.R
 import fr.univlille.tac.lucy.presentation.navigation.BottomNavigationBar
@@ -33,7 +37,8 @@ fun MusicApp(viewModel: MusicViewModel, viewModelSearch: SearchViewModel) {
 
     val isOnline by viewModel.isOnline.collectAsState()
     val snackbarHostState = remember { SnackbarHostState() }
-
+    val configuration = LocalConfiguration.current
+    val isLandscape = configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
 
     var lastNetworkState by rememberSaveable { mutableStateOf<Boolean?>(null) }
 
@@ -60,11 +65,14 @@ fun MusicApp(viewModel: MusicViewModel, viewModelSearch: SearchViewModel) {
                     title = { Text(stringResource(R.string.app_name)) },
                     colors = TopAppBarDefaults.topAppBarColors(
                         containerColor = Color.White
-                    )
+                    ),
+                    modifier = Modifier.height(if (isLandscape) 72.dp else 104.dp)
                 )
             },
             bottomBar = {
-                BottomNavigationBar(navController = navController)
+                BottomNavigationBar(navController = navController,
+                    modifier = Modifier.height(if (isLandscape) 72.dp else 104.dp)
+                    )
             },
             content = { padding ->
                 NavGraph(

@@ -118,4 +118,15 @@ class MusicViewModel(
         }
     }
 
+    fun importFavorites(uri: Uri) {
+        viewModelScope.launch {
+            try {
+                repository.importFavoritesFromJson(uri)
+            } catch (e: Exception) {
+                Log.e("IMPORT", "Erreur import JSON", e)
+            }
+        }
+    }
+
+
 }

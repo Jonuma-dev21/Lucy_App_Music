@@ -25,20 +25,36 @@ class SearchViewModel(
     private val _searchMode = MutableStateFlow(SearchMode.LOCAL)
     val searchMode: StateFlow<SearchMode> = _searchMode
 
-
+    val isOnline: StateFlow<Boolean> =
+        searchRepository.isOnline.stateIn(
+            viewModelScope,
+            SharingStarted.WhileSubscribed(5_000),
+            true
+        )
 
 
 
     val results: StateFlow<List<MusicTrack>> =
-        combine(query, searchMode) { q, mode -> q to mode }
-            .flatMapLatest { (q, mode) ->
-                searchRepository.search(q, mode == SearchMode.REMOTE)
+        combine(
+            query,
+            searchMode,
+            isOnline
+        ) { q, mode, online ->
+            Triple(q, mode, online)
+        }
+            .flatMapLatest { (q, mode, online) ->
+                searchRepository.search(
+                    query = q,
+                    isRemote = mode == SearchMode.REMOTE,
+                    isOnline = online
+                )
             }
             .stateIn(
                 viewModelScope,
                 SharingStarted.WhileSubscribed(5_000),
                 emptyList()
             )
+
 
 
     fun updateQuery(value: String) {
