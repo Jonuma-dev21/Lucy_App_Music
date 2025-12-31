@@ -9,8 +9,12 @@ color teal_700
 color white
 drawable ic_launcher_background
 drawable ic_launcher_foreground
+drawable lucy_background
 mipmap ic_launcher
 mipmap ic_launcher_round
+mipmap lucy
+mipmap lucy_foreground
+mipmap lucy_round
 string app_name
 style Theme.Lucy
 xml backup_rules

@@ -5,6 +5,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import fr.univlille.tac.lucy.presentation.ui.components.TrackDetail
+import fr.univlille.tac.lucy.presentation.ui.components.TrackDetailAdaptive
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 
 @Composable
@@ -21,7 +22,7 @@ fun TrackDetailScreen(
         return
     }
 
-    TrackDetail(
+    TrackDetailAdaptive(
         track = track,
         onFavoriteClick = { viewModel.toggleFavorite(it) },
         onClose = onBack

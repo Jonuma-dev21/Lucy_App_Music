@@ -38,14 +38,9 @@ fun TrackGridItem(
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
 
-        AsyncImage(
-            model = track.imageUrl,
-            contentDescription = "Album cover",
-            modifier = Modifier
-                .size(140.dp)
-                .background(PurpleGrey40),
-            contentScale = ContentScale.Crop
-        )
+        ResolutionImage(track, 600,  modifier = Modifier
+            .size(100.dp)
+            .background(PurpleGrey40))
 
         Spacer(modifier = Modifier.height(8.dp))
 

@@ -26,6 +26,6 @@
       applicationId="fr.univlille.tac.lucy"
       generatedSourceFolders="build/generated/ksp/release/java:build/generated/ksp/release/kotlin:build/generated/ap_generated_sources/release/out"
       generatedResourceFolders="build/generated/res/resValues/release"
-      desugaredMethodsFiles="/local/.gradle/caches/8.13/transforms/b79fd9791b8eea6e4a6392de8e6f85ed/transformed/D8BackportedDesugaredMethods.txt">
+      desugaredMethodsFiles="/home/jonuma/.gradle/caches/8.13/transforms/b79fd9791b8eea6e4a6392de8e6f85ed/transformed/D8BackportedDesugaredMethods.txt">
   </artifact>
 </variant>

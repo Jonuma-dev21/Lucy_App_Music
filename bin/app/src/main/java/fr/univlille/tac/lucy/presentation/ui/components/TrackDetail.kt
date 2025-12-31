@@ -16,6 +16,7 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.outlined.FavoriteBorder
+import androidx.compose.material.icons.outlined.OpenInNew
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.*
@@ -120,24 +121,14 @@ fun TrackDetail(
                     context.startActivity(intent)
                 }
             ) {
-                Icon(Icons.Default.Add, contentDescription = "Ouvrir")
+                Icon(
+                    imageVector = Icons.Outlined.OpenInNew,
+                    contentDescription = "Ouvrir"
+                )
             }
 
-
-            IconButton(
-                onClick = {
-                    val clipboard =
-                        context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                    val clip = ClipData.newPlainText(
-                        "track",
-                        "${track.title} - ${track.artist}"
-                    )
-                    clipboard.setPrimaryClip(clip)
-                }
-            ) {
-                Icon(Icons.Default.Add, contentDescription = "Copier")
-            }
         }
+
 
         Spacer(modifier = Modifier.height(32.dp))
 

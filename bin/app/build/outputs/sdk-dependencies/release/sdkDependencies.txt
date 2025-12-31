@@ -1256,6 +1256,137 @@ library {
 }
 library {
   maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-preferences"
+    version: "1.1.1"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-preferences-android"
+    version: "1.1.1"
+  }
+  digests {
+    sha256: "\017\025v\b8\377\004\023R\032\261Yn\212\305\311\231\303\202-\037\314?8\316moV*\356\273\254"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore"
+    version: "1.1.1"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-android"
+    version: "1.1.1"
+  }
+  digests {
+    sha256: "\374\347$\003\217\352;\336\367\260\321\252\361\f\332f\024\266\033\354fW\027P\314\233\347\004\213\225\001\031"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-core"
+    version: "1.1.1"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-core-android"
+    version: "1.1.1"
+  }
+  digests {
+    sha256: "\210:\274\221\036K\024\021\231Y\344N \245 R?Y\303\003\3504\326\263%\000{>\345\351\313l"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "org.jetbrains.kotlin"
+    artifactId: "kotlin-parcelize-runtime"
+    version: "1.9.22"
+  }
+  digests {
+    sha256: "\360\a\1775\354\202\216\024\212\311-\fj\241A\2472\265\353zJ9\026y\256\357\245\237\251\241\245\314"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "org.jetbrains.kotlin"
+    artifactId: "kotlin-android-extensions-runtime"
+    version: "1.9.22"
+  }
+  digests {
+    sha256: "\360\0057\307\002>`I3\366\251V;\033\263\270>a\373\375,\303\320\351\220\rak\253hb\244"
+  }
+  repo_index {
+    value: 1
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-core-okio"
+    version: "1.1.1"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-core-okio-jvm"
+    version: "1.1.1"
+  }
+  digests {
+    sha256: "Pq\320<{\351U_\330\036[\325\"\264\220\240j\211iNK\223\1770}\247+\307N3\303J"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-preferences-core"
+    version: "1.1.1"
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
+    groupId: "androidx.datastore"
+    artifactId: "datastore-preferences-core-jvm"
+    version: "1.1.1"
+  }
+  digests {
+    sha256: "\275,\177A\313}n\205y\003\240:\244\332M\335\3101D[\324\024\217\032\310\320\250\037P\235\006("
+  }
+  repo_index {
+  }
+}
+library {
+  maven_library {
     groupId: "androidx.room"
     artifactId: "room-runtime"
     version: "2.6.1"
@@ -1450,7 +1581,6 @@ library_dependencies {
   library_index: 23
   library_dep_index: 1
   library_dep_index: 24
-  library_dep_index: 4
   library_dep_index: 2
 }
 library_dependencies {
@@ -2252,42 +2382,128 @@ library_dependencies {
 }
 library_dependencies {
   library_index: 110
-  library_dep_index: 9
-  library_dep_index: 19
   library_dep_index: 111
-  library_dep_index: 113
-  library_dep_index: 114
-  library_dep_index: 111
-  library_dep_index: 112
 }
 library_dependencies {
   library_index: 111
-  library_dep_index: 6
-  library_dep_index: 2
   library_dep_index: 112
-  library_dep_index: 110
+  library_dep_index: 120
+  library_dep_index: 0
+  library_dep_index: 22
+  library_dep_index: 112
+  library_dep_index: 120
+  library_dep_index: 114
+  library_dep_index: 118
 }
 library_dependencies {
   library_index: 112
-  library_dep_index: 111
-  library_dep_index: 110
-  library_dep_index: 0
-  library_dep_index: 25
-  library_dep_index: 111
-  library_dep_index: 110
+  library_dep_index: 113
 }
 library_dependencies {
   library_index: 113
   library_dep_index: 6
-  library_dep_index: 0
   library_dep_index: 114
+  library_dep_index: 118
+  library_dep_index: 102
+  library_dep_index: 0
+  library_dep_index: 22
+  library_dep_index: 114
+  library_dep_index: 118
+  library_dep_index: 110
+  library_dep_index: 120
 }
 library_dependencies {
   library_index: 114
+  library_dep_index: 115
+}
+library_dependencies {
+  library_index: 115
   library_dep_index: 6
-  library_dep_index: 113
+  library_dep_index: 116
   library_dep_index: 0
-  library_dep_index: 113
+  library_dep_index: 22
+  library_dep_index: 112
+  library_dep_index: 118
+  library_dep_index: 110
+  library_dep_index: 120
+}
+library_dependencies {
+  library_index: 116
+  library_dep_index: 0
+  library_dep_index: 117
+}
+library_dependencies {
+  library_index: 117
+  library_dep_index: 0
+}
+library_dependencies {
+  library_index: 118
+  library_dep_index: 119
+}
+library_dependencies {
+  library_index: 119
+  library_dep_index: 114
+  library_dep_index: 102
+  library_dep_index: 0
+  library_dep_index: 22
+  library_dep_index: 112
+  library_dep_index: 114
+  library_dep_index: 110
+  library_dep_index: 120
+}
+library_dependencies {
+  library_index: 120
+  library_dep_index: 121
+}
+library_dependencies {
+  library_index: 121
+  library_dep_index: 114
+  library_dep_index: 118
+  library_dep_index: 102
+  library_dep_index: 0
+  library_dep_index: 112
+  library_dep_index: 114
+  library_dep_index: 118
+  library_dep_index: 110
+}
+library_dependencies {
+  library_index: 122
+  library_dep_index: 9
+  library_dep_index: 19
+  library_dep_index: 123
+  library_dep_index: 125
+  library_dep_index: 126
+  library_dep_index: 123
+  library_dep_index: 124
+}
+library_dependencies {
+  library_index: 123
+  library_dep_index: 6
+  library_dep_index: 2
+  library_dep_index: 124
+  library_dep_index: 122
+}
+library_dependencies {
+  library_index: 124
+  library_dep_index: 123
+  library_dep_index: 122
+  library_dep_index: 0
+  library_dep_index: 25
+  library_dep_index: 123
+  library_dep_index: 122
+}
+library_dependencies {
+  library_index: 125
+  library_dep_index: 6
+  library_dep_index: 0
+  library_dep_index: 126
+}
+library_dependencies {
+  library_index: 126
+  library_dep_index: 6
+  library_dep_index: 125
+  library_dep_index: 0
+  library_dep_index: 125
 }
 module_dependencies {
   module_name: "base"
@@ -2310,7 +2526,8 @@ module_dependencies {
   dependency_index: 41
   dependency_index: 50
   dependency_index: 110
-  dependency_index: 112
+  dependency_index: 122
+  dependency_index: 124
 }
 repositories {
   maven_repo {

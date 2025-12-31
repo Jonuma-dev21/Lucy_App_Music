@@ -25,6 +25,7 @@ import androidx.navigation.NavHostController
 import fr.univlille.tac.lucy.data.api.model.MusicTrack
 import fr.univlille.tac.lucy.presentation.ui.components.TrackDetail
 import fr.univlille.tac.lucy.presentation.ui.components.TrackItem
+import fr.univlille.tac.lucy.presentation.ui.components.ViewAdaptive
 import fr.univlille.tac.lucy.presentation.viewmodel.MusicViewModel
 
 @Composable
@@ -78,16 +79,11 @@ fun FavoriteScreen(
                     }
 
                 }
-                LazyColumn {
-                    items(favorites, key = { it.id }) { track ->
-                        TrackItem(
-                            track = track,
-                            onPlayClick = {},
-                            onFavoriteClick = { viewModel.toggleFavorite(it) },
-                            onClick = onTrackClick
-                        )
-                    }
-                }
+                ViewAdaptive(
+                    tracks = favorites,
+                    onFavoriteClick = { viewModel.toggleFavorite(it) },
+                    onTrackClick = onTrackClick
+                )
             }
         }
 }

@@ -6,7 +6,7 @@
     mergedManifest="build/intermediates/merged_manifest/release/processReleaseMainManifest/AndroidManifest.xml"
     proguardFiles="build/intermediates/default_proguard_files/global/proguard-android-optimize.txt-8.13.0:proguard-rules.pro"
     partialResultsDir="build/intermediates/lint_vital_partial_results/release/lintVitalAnalyzeRelease/out"
-    desugaredMethodsFiles="/local/.gradle/caches/8.13/transforms/b79fd9791b8eea6e4a6392de8e6f85ed/transformed/D8BackportedDesugaredMethods.txt">
+    desugaredMethodsFiles="/home/jonuma/.gradle/caches/8.13/transforms/b79fd9791b8eea6e4a6392de8e6f85ed/transformed/D8BackportedDesugaredMethods.txt">
   <buildFeatures
       namespacing="REQUIRED"/>
   <sourceProviders>
@@ -26,6 +26,6 @@
       applicationId="fr.univlille.tac.lucy"
       generatedSourceFolders="build/generated/ksp/release/java:build/generated/ksp/release/kotlin:build/generated/ap_generated_sources/release/out"
       generatedResourceFolders="build/generated/res/resValues/release"
-      desugaredMethodsFiles="/local/.gradle/caches/8.13/transforms/b79fd9791b8eea6e4a6392de8e6f85ed/transformed/D8BackportedDesugaredMethods.txt">
+      desugaredMethodsFiles="/home/jonuma/.gradle/caches/8.13/transforms/b79fd9791b8eea6e4a6392de8e6f85ed/transformed/D8BackportedDesugaredMethods.txt">
   </artifact>
 </variant>
